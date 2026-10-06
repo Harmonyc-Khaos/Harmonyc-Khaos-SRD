@@ -55,20 +55,25 @@ Your Magic DC is equal to 8 + your **Willpower**{: .attr-wil} modifier + your Pr
 ### Proficiencies
 
 You gain Novice Proficiency in any 3 Combat Proficiencies of your choice, including at least 1 Weapon proficiency.
+<br>
 
 You gain Novice Proficiency in any 1 Movement Proficiency of your choice, you may only choose Flight if you are capable of using that type of movement.
+<br>
 
 You gain 4 Novice Skill Proficiencies of your choice including at least 2 that utilize either the Strength or Willpower attributes. Alternatively, you can forego 2 of those to increase your rank to **Expert** proficiency in any skill of your choice which you already have Novice Proficiency in from another source.
+<br>
 
 You gain Novice Proficiency in **Strength**{: .attr-str}, **Constitution**{: .attr-con} and **Willpower**{: .attr-wil} Saves.
+<br>
 
 You gain Novice Proficiency in your Maneuver and Magic DCs.
 
 ### Features
 
-You learn 2 Principles and 2 1st Tier Arts of your choice.
+You learn two Principles and two 1st Tier Arts of your choice.
+<br>
 
-You gain 1 Feature (WIP?)
+You gain 1 Feature of your choice. At 4th, 7th, 10th, 13th, 16th, 19th, 22nd, 25th, 28th, 31st, 34th, 37th, 40th levels, you gain another Feature of your choice.
 
 # Rookie Archetypes
 
