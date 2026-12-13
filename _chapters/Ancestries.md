@@ -217,7 +217,7 @@ If you choose this heritage your **Affinity** becomes **Nature**.
 **Inspiring Prayer**{: .feature}
 You learn the '**Guidance**' spell art.
 
-During **training**, if you are **tutoring** a Skill or Language Proficiency to a dweller whose **tier of proficiency** for that skill is lower than yours, they can add your Wisdom modifier to their training rolls (min. 1).
+During **training**, if you are **tutoring** a Skill or Language Proficiency to a dweller whose **Proficiency rank** for that skill is lower than yours, they can add your Wisdom modifier to their training rolls (min. 1).
 
 </div>
 
