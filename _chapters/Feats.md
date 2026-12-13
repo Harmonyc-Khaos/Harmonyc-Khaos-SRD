@@ -27,7 +27,7 @@ Feat description goes here.
 
 <div class="feat-card" markdown="1">
 
-**Feat Name**{: .feat-name} **Passive**{: .feat-type}
+**Weapon Mastery**{: .feat-name} **Passive**{: .feat-type}
 
 **Requirements**{: .feat-meta-label} Any Combat Proficiency at Novice rank
 {: .feat-meta .feat-meta-last}
