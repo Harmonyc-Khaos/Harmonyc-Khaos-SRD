@@ -36,6 +36,68 @@ During your journey in Haros, your archetype and the titles that share a lineage
 
 ## The Scion
 
+> (WIP)
+
+(WIP)
+
+### Stats
+
+You gain an additional +1 to **Willpower**{: .attr-wil}, **Spirit**{: .attr-spi} and **Charisma**{: .attr-cha}.
+
+You gain 4 additional Health Points + your **Constitution**{: .attr-con} modifier. On a level up, you gain an additional 1d4 + your **Constitution**{: .attr-con} modifier Health points. You gain an additional amount of Mana Points equal to your **Spirit**{: .attr-wil} modifier.
+
+Your Maneuver DC is equal to 8 + your **Strength**{: .attr-str} modifier + your Proficiency rank.
+
+Your Magic DC is equal to 8 + your **Willpower**{: .attr-wil} modifier + your Proficiency rank.
+
+### Proficiencies
+
+You gain Novice Proficiency in 2 Combat Proficiencies from the following list: Brawling, Grappling, Light Blades, Improvised Weapons or Thrown Weapons.
+<br>
+
+You gain Novice Proficiency in any 1 Movement Proficiency of your choice, you may only choose Flight if you are capable of using that type of movement.
+<br>
+
+You gain 4 Novice Skill Proficiencies of your choice including at least 2 that utilize either the Willpower, Spirit or Charisma attributes. Alternatively, you can forego 2 of those to increase your rank to **Expert** proficiency in any skill of your choice which you already have Novice Proficiency in from another source.
+<br>
+
+You gain Novice Proficiency in **Willpower**{: .attr-wil}, **Spirit**{: .attr-spi} and **Charisma**{: .attr-cha} Saves.
+<br>
+
+You gain Novice Proficiency in your Maneuver and Magic DCs.
+
+#### Scion's Inheritance
+
+The **Source** of your magic is **Inherit**.
+
+When choosing this Archetype, you must pick an **Ancestor**, one whose traits you've inherited. You gain the following benefits based on which Ancestor you choose:
+
+* Anima - You gain Novice Proficiency in Prima. If you already have Proficiency then your rank goes up by 1.
+
+You gain Novice Proficiency in Divination, Transmutation and Illusion magic.
+
+<br>
+
+* Immanis - You gain Novice Proficiency in Alflos. If you already have Proficiency then your rank goes up by 1.
+
+You gain Novice Proficiency in Conjuration, Enhancement and Manipulation magic.
+
+<br>
+
+* Dracae - You gain Novice Proficiency in Dravox. If you already have Proficiency then your rank goes up by 1.
+
+You gain Expert Proficiency in Emission magic.
+
+### Features
+
+You learn two Principles and one 1st Tier Arts of your choice.
+<br>
+
+You learn two Cantrips and two 1st Tier Spells whose **Affinity** is the same as yours.
+<br>
+
+You gain 1 Feature of your choice. At 4th, 8th, 12th, 16th, 20th, 24th, 28th, 32nd, 34th, 36th, 40th levels, you gain another Feature of your choice.
+
 ## The Warrior
 
 > (WIP)

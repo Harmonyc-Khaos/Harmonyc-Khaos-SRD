@@ -39,3 +39,62 @@ You can take this feature multiple times.
 {: .feat-body}
 
 </div>
+
+## Quickstep
+
+<div class="feat-card" markdown="1">
+
+**Quickstep**{: .feat-name} **⬢**{: .feat-type}
+
+**Requirements**{: .feat-meta-label}Brawler or Rogue
+{: .feat-meta .feat-meta-last}
+
+You take the **Step** action up to 3 times.
+{: .feat-body}
+
+</div>
+
+## Swing
+
+<div class="feat-card" markdown="1">
+
+**Swing**{: .feat-name} **Passive**{: .feat-type}
+
+**Requirements**{: .feat-meta-label}Brawler
+{: .feat-meta .feat-meta-last}
+
+When you make an unarmed strike, you may take a **Step** action, before or after you make the attack.
+{: .feat-body}
+
+</div>
+
+## Burnout
+
+<div class="feat-card" markdown="1">
+
+**Burnout**{: .feat-name} **⏣**{: .feat-type}
+
+**Requirements**{: .feat-meta-label}Scion
+{: .feat-meta .feat-meta-last}
+
+You must have no levels of Fatigue to use this feature. You can use this feature as a ⏣ Rebuttal.
+{: .feat-body}
+
+You can give yourself up to 10 levels of Fatigue, you then you gain that amount in Mana Points.
+{: .feat-body}
+
+</div>
+
+## Twin Grasp
+
+<div class="feat-card" markdown="1">
+
+**Twin Grasp**{: .feat-name} **Passive**{: .feat-type}
+
+**Requirements**{: .feat-meta-label}Scion and Alflos (Novice)
+{: .feat-meta .feat-meta-last}
+
+When you cast a Manipulation spell that targets one object, you can instead target two objects.
+{: .feat-body}
+
+</div>
