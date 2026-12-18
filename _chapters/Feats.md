@@ -72,7 +72,7 @@ When you make an unarmed strike, you may take a **Step** action, before or after
 
 <div class="feat-card" markdown="1">
 
-**Burnout**{: .feat-name} **⏣**{: .feat-type}
+**Burnout**{: .feat-name} **⏣**{: .feat-action}
 
 **Requirements**{: .feat-meta-label}Scion
 {: .feat-meta .feat-meta-last}
