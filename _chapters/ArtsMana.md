@@ -413,6 +413,7 @@ You touch a dweller and recite a prayer for mercy, causing their bodies to insta
 {: .spell-upcast}
 
 **Karmic Shift**{: .spell-karmic-label} This spell's effects change based on your Karma.
+{: .spell-karmic}
 
 **Virtue**{: .positive-karma}: If your Karma's value exceeds positive 150, you can end the effect of a **Condition** on the target. If the value is 300 or higher, then you can end a number of conditions equal to your Magic modifier.
 {: .spell-karmic}
