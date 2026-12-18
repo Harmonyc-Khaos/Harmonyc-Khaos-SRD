@@ -66,24 +66,17 @@ You gain Novice Proficiency in **Willpower**{: .attr-wil}, **Spirit**{: .attr-sp
 
 You gain Novice Proficiency in your Maneuver and Magic DCs.
 
-#### Scion's Inheritance
+### Scion's Inheritance
 
 The **Source** of your magic is **Inherit**.
 
 When choosing this Archetype, you must pick an **Ancestor**, one whose traits you've inherited. You gain the following benefits based on which Ancestor you choose:
 
-* Anima - You gain Novice Proficiency in Prima. If you already have Proficiency then your rank goes up by 1.
-You gain Novice Proficiency in Divination, Transmutation and Illusion magic.
+* Anima - You gain Novice Proficiency in Prima. If you already have Proficiency then your rank goes up by 1. You gain Novice Proficiency in Divination, Transmutation and Illusion magic.
 
-<br>
+* Immanis - You gain Novice Proficiency in Alflos. If you already have Proficiency then your rank goes up by 1. You gain Novice Proficiency in Conjuration, Enhancement and Manipulation magic.
 
-* Immanis - You gain Novice Proficiency in Alflos. If you already have Proficiency then your rank goes up by 1.
-You gain Novice Proficiency in Conjuration, Enhancement and Manipulation magic.
-
-<br>
-
-* Dracae - You gain Novice Proficiency in Dravox. If you already have Proficiency then your rank goes up by 1.
-You gain Expert Proficiency in Emission magic.
+* Dracae - You gain Novice Proficiency in Dravox. If you already have Proficiency then your rank goes up by 1. You gain Expert Proficiency in Emission magic.
 
 ### Features
 

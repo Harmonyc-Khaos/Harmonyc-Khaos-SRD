@@ -33,7 +33,7 @@ A Homonis character has an additional 4 **Health Points**. They are some of the 
 ### Stats
 You gain 3 additional Attribute points and you may add them to any Attribute of your choice.
 
-Your base **movement speed** is 9 m/**R**{: .notation title="Round"}
+Your base **movement speed** is 6 sq/**R**{: .notation title="Round"}
 
 Your base **Evasion** stat is 8.
 
@@ -111,7 +111,7 @@ The ability gifted to House Kosemiel by Him. It allows them to unlock the power 
 
 At the start of your turn, you may expend 1 Mana to gain a ⬡ token. until the end of the current round. If you are capable of using 3rd-tier arts or can cast 3rd-tier or higher spells, you can instead expend 3 Mana to gain a ⬢ token.
 
-You must complete a rest before you use this feature again.
+You can only use this feature again once per combat encounter.
 
 </div>
 
@@ -194,7 +194,7 @@ If you choose this heritage your **Affinity** becomes **Lightning**.
 **Sovereign's Call**{: .feature}
 As a ⬢ action, you can grant a number of dwellers (up to your Charisma modifier) bonus to **accuracy**, **damage**, **damage reduction** and **evasion** until the end of their next round. This bonus is equal your **Oration** value.
 
-You must complete a rest before you use this feature again.
+You can only use this feature again once per combat encounter.
 
 </div>
 

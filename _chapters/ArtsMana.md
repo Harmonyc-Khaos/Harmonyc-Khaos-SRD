@@ -206,7 +206,7 @@ Spell description goes here.
 **Affinity**{: .spell-tag-label} Fire
 {: .spell-tags}
 
-**Sources**{: .spell-tag-label} Inherit · Logos
+**Sources**{: .spell-tag-label} Inherit · Reason
 {: .spell-tags .spell-tags-last}
 
 **Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Prima (**Novice**)
@@ -244,7 +244,7 @@ You condense your mana in the palm of your hand and transmute it into a flame mi
 **Affinity**{: .spell-tag-label} Arcane
 {: .spell-tags}
 
-**Sources**{: .spell-tag-label} Expression · Inherit · Logos
+**Sources**{: .spell-tag-label} Expression · Inherit · Reason
 {: .spell-tags}
 
 **Requirements**{: .spell-tag-label} 3 **Intelligence**{: .attr-int} · Emission (Novice) · Prima (Novice)
@@ -278,13 +278,13 @@ If your **Intelligence**{: .attr-int} modifier is negative, you subtract the num
 {: .spell-infusion}
 
 - Fire: The damage type becomes fire. If one dweller takes 10 or more fire damage from this spell, they are set ablaze.
-- Water: The damage type becomes bludgeoning and each projectile deals 1 additional acid or cold damage to all dwellers within 1.5 meters of the target.
-- Air: The damage type becomes slashing or sonic. For each 6 damage they take, you can either push the target(s) 1.5 meters back or take the Step basic action as a ⏣.
+- Water: The damage type becomes bludgeoning and each projectile deals 1 additional acid or cold damage to all dwellers within 1 sq of the target.
+- Air: The damage type becomes slashing or sonic. For each 6 damage they take, you can either push the target(s) 1 sq back or take the Step basic action as a ⏣.
 - Earth: The damage type becomes bludgeoning or piercing. The damage counts as double against an object's hardness.
 - Lightning: The damage type becomes lightning. If one dweller takes maximum damage from 3 projectiles or more, they must succeed on a Constitution Save against your Magic DC, on a failure, they become stunned until the start of their next turn.
-- Ice: The damage type becomes cold and each projectile deals 1 additional piercing or bludgeoning damage to all dwellers within 1.5 meters of the target.
+- Ice: The damage type becomes cold and each projectile deals 1 additional piercing or bludgeoning damage to all dwellers within 1 sq of the target.
 - Life: You deal no damage; instead the projectiles grant 1 level of fatigue if the total amount rolled is higher than the target's maximum health points. If the total is a multiple of that target's maximum health points, you apply multiple levels of fatigue until the remainder is less than the target's maximum health points.  Alternatively, you can cause a projectile to heal a dweller instead. You can choose which effect each projectile(s) uses.
-- Dark: The damage type becomes necrotic. Their movement is reduced by 1.5 meters for each 6 damage they take until the end of their next turn or until they regain hit points.
+- Dark: The damage type becomes necrotic. Their movement is reduced by 1 sq for each 6 damage they take until the end of their next turn or until they regain hit points.
 - Nature: The damage type becomes poison. If one dweller takes 10 or more poison damage from this spell, they become poisoned. While poisoned by this effect, they take 1d4 poison damage at the end of each **R**{: .notation title="Round"} for 1 minute. At the end of that minute, they must succeed on a Constitution Save against your Magic DC, on a failure, the duration of the poison refreshes.
 - Null: The damage type becomes almighty.
 {: .spell-body-list}
@@ -303,7 +303,7 @@ If your **Intelligence**{: .attr-int} modifier is negative, you subtract the num
 **Affinity**{: .spell-tag-label} Arcane
 {: .spell-tags}
 
-**Sources**{: .spell-tag-label} Expression · Inherit · Logos
+**Sources**{: .spell-tag-label} Expression · Inherit · Reason
 {: .spell-tags .spell-tags-last}
 
 **Requirements**{: .spell-tag-label} 5 **Spirit**{: .attr-spi}
@@ -347,7 +347,7 @@ When an attack is declared against you or targets an area that includes you, you
 **Affinity**{: .spell-tag-label} Arcane
 {: .spell-tags}
 
-**Sources**{: .spell-tag-label} Expression · Vow · Logos
+**Sources**{: .spell-tag-label} Expression · Reason · Vow
 {: .spell-tags .spell-tags-last}
 
 **Requirements**{: .spell-tag-label} 9 **Intelligence**{: .attr-int} · 9 **Spirit**{: .attr-spi} · 9 **Willpower**{: .attr-wil}
@@ -368,7 +368,62 @@ When an attack is declared against you or targets an area that includes you, you
 You recall the shape of a weapon you've once held. You can choose a weapon of **Common**{: .quality-common} or **Uncommon**{: .quality-uncommon} quality that you've seen in person and must be able to clearly recall its design and know its intricacies such as magical effects (if any). For the duration, you may recreate that weapon to wield as you wish. If the replica is lost or destroyed during the duration of the spell, you may repay the Mana Cost as well as a ⬡ to replicate it again. You can replicate a number of weapons at once up to your **Intelligence**{: .attr-int} modifier (min 1).
 {: .spell-body}
 
-**Upcast**{: .spell-upcast-label} As a 5th-tier spell, you can recreate weapons up to **Rare**{: .quality-rare} quality. As 7th-tier, up to **Epic**{: .quality-epic} quality. As 9th-tier level, up to **Legendary**{: .quality-legendary} quality. At 10th-tier, the weapon becomes a permanent item if not dispelled or destroyed before the spell ends.
+**Upcast**{: .spell-upcast-label} As a 5th-tier spell or higher, you can recreate weapons up to **Rare**{: .quality-rare} quality. As 7th-tier or higher, up to **Epic**{: .quality-epic} quality. As 9th-tier level or higher, up to **Legendary**{: .quality-legendary} quality. At 10th-tier, the weapon becomes a permanent item if not dispelled or destroyed before the spell ends.
 {: .spell-upcast}
+
+</div>
+
+### Heal
+
+<div class="spell-card" markdown="1">
+
+**Heal**{: .spell-name} **1st Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Enhancement
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Life
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Divine · Vow
+{: .spell-tags}
+
+**Requirements**{: .spell-tag-label} 5 **Spirit**{: .attr-spi}
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} Touch
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} Instant
+{: .spell-meta .spell-meta-last}
+
+You touch a dweller and recite a prayer for mercy, causing their bodies to instantly heal from injuries. The target regains 2d4+2 hit points. This spell has no effect on the undead or constructs.
+{: .spell-body}
+
+**Overcast**{: .spell-overcast-label} By expending an additional ⬢, you can provide the benefits of 'Heal' to all dwellers within 1 sq of you. If you have Novice Proficiency or higher in Emission, you can expend additional ⬢ to increase the area of effect by 1 sq up to a distance equal to your Proficiency modifier.
+{: .spell-overcast}
+
+**Upcast**{: .spell-upcast-label} When you cast this spell at a tier above 1st, the amount of healing increases by 2d4+2 per spell tier. As a 3rd-tier-spell or higher, you also grant the target an additional 1 sq of movement until the end of their next turn. As a 5th-tier-spell, the previous effect increases by an additional 1 sq of movement, up to 2 sq of movement.
+{: .spell-upcast}
+
+**Karmic Shift**{: .spell-karmic-label} 
+
+**Virtue**{: .positive-karma}: If your Karma's value exceeds positive 150, you can end the effect of a **Condition** on the target. If the value is 300 or higher, then you can end a number of conditions equal to your Magic modifier.
+{: .spell-karmic}
+
+**Sin**{: .negative-karma}: If your Karma's value exceeds negative 150, this spell's School becomes 'Necromancy'. You can now heal undead with this spell. Alternatively, you can target a dweller within range and attack them. When you do, you make a touch spell attack, on a hit the target takes 2d8 necrotic damage per spell tier and you can choose another dweller within range of the spell, that dweller is healed by the amount equal to the damage dealt.
+{: .spell-karmic}
+
+When you cast this version of the spell with Overcast, you can target any number of dwellers within range. The targets make a Constitution save against your Magic DC, taking the aforementioned amount of damage. On a critical failure, their movement speed is also reduced by 2 sq until the end of their next turn. One dweller of your choice within range is healed by an amount equal to the total damage dealt.
+{: .spell-karmic}
+
+If the value is 300 or higher, when you roll maximum damage with at least half of your damage die for this spell on target dweller, you grant that target(s) 1 level of Fatigue and the target of the healing is granted a 'Vile Recovery' token. While a dweller has this token, they are granted +1 to all their rolls and effects that apply their DC to other dwellers per token. At the end of a rest, all 'Vile Recovery' tokens are lost. If you deal maximum damage instead, the target of the healing is granted 2 'Vile Recovery' tokens.
+{: .spell-karmic}
 
 </div>

@@ -730,7 +730,8 @@ body {
 .chapter .spell-upcast,
 .chapter .spell-drawback,
 .chapter .spell-sink,
-.chapter .spell-infusion {
+.chapter .spell-infusion,
+.chapter .spell-karmic {
   margin: 0;
   padding: 8px 18px;
   font-size: 0.9rem;
@@ -740,7 +741,8 @@ body {
 .chapter .spell-upcast-label,
 .chapter .spell-drawback-label,
 .chapter .spell-sink-label,
-.chapter .spell-infusion-label  {
+.chapter .spell-infusion-label,
+.chapter .spell-karmic-label {
   font-family: var(--font-ui);
   font-weight: 700;
   font-size: 0.8rem;

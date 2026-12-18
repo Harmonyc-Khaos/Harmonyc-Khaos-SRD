@@ -10,7 +10,7 @@ slug: chapter-6
 
 <div class="feat-card" markdown="1">
 
-**Feat Name**{: .feat-name} **⬢**{: .feat-action} **Passive**{: .feat-type} **Triggered**{: .feat-type}
+**Feat Name**{: .feat-name} **⬢**{: .feat-action} **Passive**{: .feat-type}
 
 **Requirements**{: .feat-meta-label} X **Attribute**{: .attr-xxx}
 {: .feat-meta .feat-meta-last}
@@ -44,9 +44,9 @@ You can take this feature multiple times.
 
 <div class="feat-card" markdown="1">
 
-**Quickstep**{: .feat-name} **⬢**{: .feat-type}
+**Quickstep**{: .feat-name} **⬢**{: .feat-action}
 
-**Requirements**{: .feat-meta-label}Brawler or Rogue
+**Requirements**{: .feat-meta-label}Brawler ∨ Rogue
 {: .feat-meta .feat-meta-last}
 
 You take the **Step** action up to 3 times.
@@ -91,7 +91,7 @@ You can give yourself up to 10 levels of Fatigue, you then you gain that amount 
 
 **Twin Grasp**{: .feat-name} **Passive**{: .feat-type}
 
-**Requirements**{: .feat-meta-label}Scion and Alflos (Novice)
+**Requirements**{: .feat-meta-label}Scion · Alflos (Novice)
 {: .feat-meta .feat-meta-last}
 
 When you cast a Manipulation spell that targets one object, you can instead target two objects.
