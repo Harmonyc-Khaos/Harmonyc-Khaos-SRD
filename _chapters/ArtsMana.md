@@ -423,7 +423,7 @@ You touch a dweller and recite a prayer for mercy, causing their bodies to insta
 When you cast this version of the spell with Overcast, you can target any number of dwellers within range. The targets make a Constitution save against your Magic DC, taking the aforementioned amount of damage. On a critical failure, their movement speed is also reduced by 2 sq until the end of their next turn. One dweller of your choice within range is healed by an amount equal to the total damage dealt.
 {: .spell-karmic}
 
-If the value is 300 or higher, when you roll maximum damage with at least half of your damage die for this spell on target dweller, you grant that target(s) 1 level of Fatigue and the target of the healing is granted a 'Vile Recovery' token. While a dweller has this token, they are granted +1 to all their rolls and effects that apply their DC to other dwellers per token. At the end of a rest, all 'Vile Recovery' tokens are lost. If you deal maximum damage instead, the target of the healing is granted 2 'Vile Recovery' tokens.
+If the value is 300 or higher, when you roll maximum damage with at least half of your damage die for this spell on a target dweller(s), you grant that target(s) 1 level of Fatigue and the target of the healing is granted a 'Vile Recovery' token. While a dweller has this token, they are granted +1 to all their rolls and effects that apply their DC to other dwellers per token. At the end of a rest, all 'Vile Recovery' tokens are lost. If you deal maximum damage instead, the target is granted 2 levels of Fatigue and the target of the healing is granted 2 'Vile Recovery' tokens.
 {: .spell-karmic}
 
 </div>
