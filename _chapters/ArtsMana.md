@@ -412,7 +412,8 @@ You touch a dweller and recite a prayer for mercy, causing their bodies to insta
 **Upcast**{: .spell-upcast-label} When you cast this spell at a tier above 1st, the amount of healing increases by 2d4+2 per spell tier. As a 3rd-tier-spell or higher, you also grant the target an additional 1 sq of movement until the end of their next turn. As a 5th-tier-spell, the previous effect increases by an additional 1 sq of movement, up to 2 sq of movement.
 {: .spell-upcast}
 
-**Karmic Shift**{: .spell-karmic-label}
+**Karmic Shift**{: .spell-karmic-label} This spell's effects change based on your Karma.
+
 **Virtue**{: .positive-karma}: If your Karma's value exceeds positive 150, you can end the effect of a **Condition** on the target. If the value is 300 or higher, then you can end a number of conditions equal to your Magic modifier.
 {: .spell-karmic}
 
