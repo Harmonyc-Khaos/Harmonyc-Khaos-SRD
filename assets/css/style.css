@@ -311,7 +311,7 @@ body {
 }
 
 .chapter .feat-meta.feat-meta-last {
-  padding-bottom: 10px;
+  padding-bottom: 5px;
   border-bottom: 1px solid var(--border);
 }
 
@@ -677,7 +677,7 @@ body {
 }
 
 .chapter .spell-meta.spell-meta-last {
-  padding-bottom: 10px;
+  padding-bottom: 5px;
   border-bottom: 1px solid var(--border);
 }
 
