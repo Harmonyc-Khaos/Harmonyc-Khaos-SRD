@@ -33,6 +33,8 @@ Art description goes here.
 
 </div>
 
+## Principles
+
 ### Vel
 
 <div class="art-card" markdown="1">
@@ -100,6 +102,8 @@ You must maintain **concentration** to keep this effect active. Declaring an att
 
 </div>
 
+## 1st Tier
+
 ### Charge
 <div class="art-card" markdown="1">
 
@@ -113,19 +117,33 @@ You use mana to enhance your physical prowess. If the next attack you make hits,
 
 </div>
 
-### Second Wind
+### Jump
 <div class="art-card" markdown="1">
 
-**Second Wind**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+**Jump**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
 
-**Requirements**{: .art-tag-label} Warrior / Brawler · Enhancement (Novice)
+**Requirements**{: .art-tag-label}Enhancement (Novice)
 {: .art-tags .art-tags-last}
 
-You enhance your natural recovery using mana. You regain 1d10 + your level hit points.
+You enhance your legs with mana to propel yourself. You jump 6 sq in any direction without touching the ground. You must land on a solid stable surface or you fall at the end of your turn.
 {: .art-body}
 
-**Mana Sink**{: .art-effect-label} You can expend an additional amount of mana to increase the healing by 1d10 per additional mana point spent.
+**Mana Sink**{: .art-effect-label} You can expend an additional amount of mana to increase the distance by 2 sq per additional mana point spent.
 {: .art-body .art-body-more}
+
+</div>
+
+### Lunge
+
+<div class="art-card" markdown="1">
+
+**Lunge**{: .art-name} **⬢⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} 7 **Strength**{: .attr-str}
+{: .art-tags .art-tags-last}
+
+Make an attack with a weapon that you are wielding. That attack's range increases by 1 sq and deals an additional amount of damage equal to your weapon's average damage. If you make a Called Shot with this attack, it has no penalties to your accuracy.
+{: .art-body}
 
 </div>
 
@@ -150,32 +168,18 @@ If the next attack you make hits, it ignores the **damage reduction** provided b
 
 </div>
 
-### Lunge
-
+### Second Wind
 <div class="art-card" markdown="1">
 
-**Lunge**{: .art-name} **⬢⬢**{: .art-action} **1st Tier**{: .art-tier}
+**Second Wind**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
 
-**Requirements**{: .art-tag-label} 7 **Strength**{: .attr-str}
+**Requirements**{: .art-tag-label} Warrior / Brawler · Enhancement (Novice)
 {: .art-tags .art-tags-last}
 
-Make an attack with a weapon that you are wielding. That attack's range increases by 1 sq and deals an additional amount of damage equal to your weapon's average damage. If you make a Called Shot with this attack, it has no penalties to your accuracy.
+You enhance your natural recovery using mana. You regain 1d10 + your level hit points.
 {: .art-body}
 
-</div>
-
-### Jump
-<div class="art-card" markdown="1">
-
-**Jump**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
-
-**Requirements**{: .art-tag-label}Enhancement (Novice)
-{: .art-tags .art-tags-last}
-
-You enhance your legs with mana to propel yourself. You jump 6 sq in any direction without touching the ground. You must land on a solid stable surface or you fall at the end of your turn.
-{: .art-body}
-
-**Mana Sink**{: .art-effect-label} You can expend an additional amount of mana to increase the distance by 2 sq per additional mana point spent.
+**Mana Sink**{: .art-effect-label} You can expend an additional amount of mana to increase the healing by 1d10 per additional mana point spent.
 {: .art-body .art-body-more}
 
 </div>
@@ -226,6 +230,8 @@ Spell description goes here.
 
 </div>
 
+## Cantrips
+
 ### Fire Bolt
 
 <div class="spell-card" markdown="1">
@@ -261,6 +267,143 @@ You condense your mana in the palm of your hand and transmute it into a flame mi
 
 **Overcast**{: .spell-overcast-label} By expending an additional ⬡, you can set the target ablaze.
 {: .spell-overcast}
+
+</div>
+
+## 1st Tier
+
+### Feather Fall
+
+<div class="spell-card" markdown="1">
+
+**Feather Fall**{: .spell-name} **1st Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Transmutation
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Air
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Divine · Expression · Inherit · Reason · Vow
+{: .spell-tags .spell-tags-last}
+
+**Requirements**{: .spell-tag-label} 7 **Intelligence**{: .attr-int}
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ▶⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} 6 sq
+{: .spell-meta}
+
+**Target**{: .spell-meta-label} One dweller or object
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} 1 minute
+{: .spell-meta .spell-meta-last}
+
+You alter the buoyancy of the air around a falling dweller or object, breaking their fall. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
+{: .spell-body}
+
+**Overcast**{: .spell-overcast-label} You can cast this spell as a ⬢⬢ action instead to grant the benefits of 'Feather Fall' to all dwellers of your choice within 3 sq of you and its effects only end after the duration.
+{: .spell-overcast}
+
+</div>
+
+### Heal
+
+<div class="spell-card" markdown="1">
+
+**Heal**{: .spell-name} **1st Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Enhancement
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Life
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Divine · Vow
+{: .spell-tags}
+
+**Requirements**{: .spell-tag-label} 5 **Spirit**{: .attr-spi}
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} Touch
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} Instant
+{: .spell-meta .spell-meta-last}
+
+You touch a dweller and recite a prayer for mercy, causing their bodies to instantly heal from injuries. The target regains 2d4+2 hit points. This spell has no effect on the undead or constructs.
+{: .spell-body}
+
+**Overcast**{: .spell-overcast-label} By expending an additional ⬢, you can provide the benefits of 'Heal' to all dwellers within 1 sq of you. If you have Novice Proficiency or higher in Emission, you can expend additional ⬢ to increase the area of effect by 1 sq up to a distance equal to your Proficiency modifier.
+{: .spell-overcast}
+
+**Upcast**{: .spell-upcast-label} When you cast this spell at a tier above 1st, the amount of healing increases by 2d4+2 per spell tier. As a 3rd-tier-spell or higher, you also grant the target an additional 1 sq of movement until the end of their next turn. As a 5th-tier-spell, the previous effect increases by an additional 1 sq of movement, up to 2 sq of movement.
+{: .spell-upcast}
+
+**Karmic Shift**{: .spell-karmic-label} This spell's effects change based on your Karma.
+{: .spell-karmic}
+
+**Virtue**{: .positive-karma}: If your Karma's value exceeds positive 150, you can end the effect of a **Condition** on the target. If the value is 300 or higher, then you can end a number of conditions equal to your Magic modifier.
+{: .spell-karmic}
+
+**Sin**{: .negative-karma}: If your Karma's value exceeds negative 150, this spell's School becomes 'Necromancy'. You can now heal undead with this spell. Alternatively, you can target a dweller within range and attack them. When you do, you make a touch spell attack, on a hit the target takes 2d8 necrotic damage per spell tier and you can choose another dweller within range of the spell, that dweller is healed by the amount equal to the damage dealt.
+{: .spell-karmic}
+
+When you cast this version of the spell with Overcast, you can target any number of dwellers within range. The targets make a Constitution save against your Magic DC, taking the aforementioned amount of damage. On a critical failure, their movement speed is also reduced by 2 sq until the end of their next turn. One dweller of your choice within range is healed by an amount equal to the total damage dealt.
+{: .spell-karmic}
+
+If the value is 300 or higher, when you roll maximum damage with at least half of your damage die for this spell on a target dweller(s), you grant that target(s) 1 level of Fatigue and the target of the healing is granted a 'Vile Recovery' token. While a dweller has this token, they are granted +1 to all their rolls and effects that apply their DC to other dwellers per token. At the end of a rest, all 'Vile Recovery' tokens are lost. If you deal maximum damage instead, the target is granted 2 levels of Fatigue and the target of the healing is granted 2 'Vile Recovery' tokens.
+{: .spell-karmic}
+
+</div>
+
+### Leap
+
+<div class="spell-card" markdown="1">
+
+**Leap**{: .spell-name} **1st Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Enhancement · Transmutation
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Air
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Divine · Expression · Inherit · Reason · Vow
+{: .spell-tags .spell-tags-last}
+
+**Requirements**{: .spell-tag-label} 10 **Intelligence**{: .attr-int} · Jump · Feather Fall
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} Touch
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} 1 minute
+{: .spell-meta .spell-meta-last}
+
+You bless a dweller with an aura of wind that is barely visible and is heard as a constant faint stream around the target, granting them ability to perform a soaring leap. Until the end of this spell's duration, they can, as a ⏣ action during their turn, jump 6 sq in any direction without touching the ground. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
+{: .spell-body}
+
+**Mana Sink**{: .spell-sink-label} You can expend an additional amount of mana to increase the distance of the jump by 2 sq per additional mana point spent.
+{: .spell-sink}
 
 </div>
 
@@ -367,6 +510,10 @@ When an attack is declared against you or targets an area that includes you, you
 
 </div>
 
+## 2nd Tier
+
+## 3rd Tier
+
 ### Project Weapon
 
 <div class="spell-card" markdown="1">
@@ -404,140 +551,3 @@ You recall the shape of a weapon you've once held. You can choose a weapon of **
 {: .spell-upcast}
 
 </div>
-
-### Heal
-
-<div class="spell-card" markdown="1">
-
-**Heal**{: .spell-name} **1st Tier**{: .spell-tier}
-
-**School**{: .spell-tag-label} Enhancement
-{: .spell-tags}
-
-**Affinity**{: .spell-tag-label} Life
-{: .spell-tags}
-
-**Sources**{: .spell-tag-label} Divine · Vow
-{: .spell-tags}
-
-**Requirements**{: .spell-tag-label} 5 **Spirit**{: .attr-spi}
-{: .spell-tags .spell-tags-last}
-
-**Cast Time**{: .spell-meta-label} ⬢
-{: .spell-meta}
-
-**Range**{: .spell-meta-label} Touch
-{: .spell-meta}
-
-**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
-{: .spell-meta}
-
-**Duration**{: .spell-meta-label} Instant
-{: .spell-meta .spell-meta-last}
-
-You touch a dweller and recite a prayer for mercy, causing their bodies to instantly heal from injuries. The target regains 2d4+2 hit points. This spell has no effect on the undead or constructs.
-{: .spell-body}
-
-**Overcast**{: .spell-overcast-label} By expending an additional ⬢, you can provide the benefits of 'Heal' to all dwellers within 1 sq of you. If you have Novice Proficiency or higher in Emission, you can expend additional ⬢ to increase the area of effect by 1 sq up to a distance equal to your Proficiency modifier.
-{: .spell-overcast}
-
-**Upcast**{: .spell-upcast-label} When you cast this spell at a tier above 1st, the amount of healing increases by 2d4+2 per spell tier. As a 3rd-tier-spell or higher, you also grant the target an additional 1 sq of movement until the end of their next turn. As a 5th-tier-spell, the previous effect increases by an additional 1 sq of movement, up to 2 sq of movement.
-{: .spell-upcast}
-
-**Karmic Shift**{: .spell-karmic-label} This spell's effects change based on your Karma.
-{: .spell-karmic}
-
-**Virtue**{: .positive-karma}: If your Karma's value exceeds positive 150, you can end the effect of a **Condition** on the target. If the value is 300 or higher, then you can end a number of conditions equal to your Magic modifier.
-{: .spell-karmic}
-
-**Sin**{: .negative-karma}: If your Karma's value exceeds negative 150, this spell's School becomes 'Necromancy'. You can now heal undead with this spell. Alternatively, you can target a dweller within range and attack them. When you do, you make a touch spell attack, on a hit the target takes 2d8 necrotic damage per spell tier and you can choose another dweller within range of the spell, that dweller is healed by the amount equal to the damage dealt.
-{: .spell-karmic}
-
-When you cast this version of the spell with Overcast, you can target any number of dwellers within range. The targets make a Constitution save against your Magic DC, taking the aforementioned amount of damage. On a critical failure, their movement speed is also reduced by 2 sq until the end of their next turn. One dweller of your choice within range is healed by an amount equal to the total damage dealt.
-{: .spell-karmic}
-
-If the value is 300 or higher, when you roll maximum damage with at least half of your damage die for this spell on a target dweller(s), you grant that target(s) 1 level of Fatigue and the target of the healing is granted a 'Vile Recovery' token. While a dweller has this token, they are granted +1 to all their rolls and effects that apply their DC to other dwellers per token. At the end of a rest, all 'Vile Recovery' tokens are lost. If you deal maximum damage instead, the target is granted 2 levels of Fatigue and the target of the healing is granted 2 'Vile Recovery' tokens.
-{: .spell-karmic}
-
-</div>
-
-### Feather Fall
-
-<div class="spell-card" markdown="1">
-
-**Feather Fall**{: .spell-name} **1st Tier**{: .spell-tier}
-
-**School**{: .spell-tag-label} Transmutation
-{: .spell-tags}
-
-**Affinity**{: .spell-tag-label} Air
-{: .spell-tags}
-
-**Sources**{: .spell-tag-label} Divine · Expression · Inherit · Reason · Vow
-{: .spell-tags .spell-tags-last}
-
-**Requirements**{: .spell-tag-label} 7 **Intelligence**{: .attr-int}
-{: .spell-tags .spell-tags-last}
-
-**Cast Time**{: .spell-meta-label} ▶⬢
-{: .spell-meta}
-
-**Range**{: .spell-meta-label} 6 sq
-{: .spell-meta}
-
-**Target**{: .spell-meta-label} One dweller or object
-{: .spell-meta}
-
-**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
-{: .spell-meta}
-
-**Duration**{: .spell-meta-label} 1 minute
-{: .spell-meta .spell-meta-last}
-
-You alter the buoyancy of the air around a falling dweller or object, breaking their fall. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
-{: .spell-body}
-
-**Overcast**{: .spell-overcast-label} You can cast this spell as a ⬢⬢ action instead to grant the benefits of 'Feather Fall' to all dwellers of your choice within 3 sq of you and its effects only end after the duration.
-{: .spell-overcast}
-
-</div>
-
-### Leap
-
-<div class="spell-card" markdown="1">
-
-**Leap**{: .spell-name} **1st Tier**{: .spell-tier}
-
-**School**{: .spell-tag-label} Enhancement · Transmutation
-{: .spell-tags}
-
-**Affinity**{: .spell-tag-label} Air
-{: .spell-tags}
-
-**Sources**{: .spell-tag-label} Divine · Expression · Inherit · Reason · Vow
-{: .spell-tags .spell-tags-last}
-
-**Requirements**{: .spell-tag-label} 10 **Intelligence**{: .attr-int} · Jump · Feather Fall
-{: .spell-tags .spell-tags-last}
-
-**Cast Time**{: .spell-meta-label} ⬢
-{: .spell-meta}
-
-**Range**{: .spell-meta-label} Touch
-{: .spell-meta}
-
-**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
-{: .spell-meta}
-
-**Duration**{: .spell-meta-label} 1 minute
-{: .spell-meta .spell-meta-last}
-
-You bless a dweller with an aura of wind that is barely visible and is heard as a constant faint stream around the target, granting them ability to perform a soaring leap. Until the end of this spell's duration, they can, as a ⏣ action during their turn, jump 6 sq in any direction without touching the ground. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
-{: .spell-body}
-
-**Mana Sink**{: .spell-sink-label} You can expend an additional amount of mana to increase the distance of the jump by 2 sq per additional mana point spent.
-{: .spell-sink}
-
-</div>
-
-###
