@@ -115,7 +115,7 @@ You must maintain **concentration** to keep this effect active. Declaring an att
 You use mana to enhance your weapon's reach, sending out a flying air blade as you swing. The next weapon attack that you make with 'Light Blades', 'Versatile Blades' or 'Heavy Blades' gains a reach of 3 sq and you can choose to make it deal force damage instead.
 {: .art-body}
 
-**Mastery**{: .art-effect-label}
+**Potency**{: .art-effect-label}
 {: .art-body .art-body-more}
 - If you have Expert proficiency in Emission, the reach becomes 6 sq and the benefits from 'Air Slash' remain active until the end of this **R**{: .notation title="Round"}.
 - With Master proficiency, the reach becomes 12 sq and the duration of the previous effect remains active for 1 minute.
@@ -199,7 +199,7 @@ You must have Auga active to use Oculide. While active, you gain a +5 bonus to A
 If the next attack you make hits, it ignores the **damage reduction** provided by the target's armor.
 {: .art-body}
 
-**Mastery**{: .art-effect-label}
+**Potency**{: .art-effect-label}
 {: .art-body .art-body-more}
 - If you have Novice proficiency in Enhancement, you also ignore the target's resistance to damage.
 - With Expert proficiency, you also ignore immunity.
@@ -225,7 +225,7 @@ You extend your mana to an object that you are wielding to enhance it. If the ob
 If the object is a shield, it gains an additional 2 **DR** against physical damage per your Enhancement Proficiency rank.
 {: .art-body}
 
-**Mastery**{: .art-effect-label}
+**Potency**{: .art-effect-label}
 {: .art-body .art-body-more}
 - If you have Expert proficiency in Enhancement, the duration increases to 1 hour.
 - With Master proficiency, the duration increases to 1 day.
