@@ -485,13 +485,16 @@ If the value is 300 or higher, when you roll maximum damage with at least half o
 **Range**{: .spell-meta-label} 6 sq
 {: .spell-meta}
 
+**Target**{: .spell-meta-label} One dweller or object
+{: .spell-meta}
+
 **Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
 {: .spell-meta}
 
 **Duration**{: .spell-meta-label} 1 minute
 {: .spell-meta .spell-meta-last}
 
-You target a falling dweller or object. You enhance the buoyancy of the air around the target, breaking their fall. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
+You alter the buoyancy of the air around a falling dweller or object, breaking their fall. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
 {: .spell-body}
 
 **Overcast**{: .spell-overcast-label} You can cast this spell as a ⬢⬢ action instead to grant the benefits of 'Feather Fall' to all dwellers of your choice within 3 sq of you and its effects only end after the duration.
@@ -529,10 +532,12 @@ You target a falling dweller or object. You enhance the buoyancy of the air arou
 **Duration**{: .spell-meta-label} 1 minute
 {: .spell-meta .spell-meta-last}
 
-You bless a dweller with an aura of wind that is barely visible and is heard as a constant gust around the target, granting them ability to perform a soaring leap. Until the end of this spell's duration, they can, as a ⏣ action during their turn, jump 6 sq in any direction without touching the ground. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
+You bless a dweller with an aura of wind that is barely visible and is heard as a constant faint stream around the target, granting them ability to perform a soaring leap. Until the end of this spell's duration, they can, as a ⏣ action during their turn, jump 6 sq in any direction without touching the ground. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
 {: .spell-body}
 
 **Mana Sink**{: .spell-sink-label} You can expend an additional amount of mana to increase the distance of the jump by 2 sq per additional mana point spent.
 {: .spell-sink}
 
 </div>
+
+###
