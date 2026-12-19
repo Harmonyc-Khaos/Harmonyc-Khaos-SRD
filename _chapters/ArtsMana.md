@@ -147,6 +147,26 @@ Make an attack with a weapon that you are wielding. That attack's range increase
 
 </div>
 
+### Oculide
+
+<div class="art-card" markdown="1">
+
+**Oculide**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Auga · 5 **Intelligence**{: .attr-int} · 5 **Spirit**{: .attr-spi} · 5 **Willpower**{: .attr-wil}
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} 1 minute
+{: .art-tags .art-tags-last}
+
+You must have Auga active to use Oculide. While active, you gain a +5 bonus to Arcana and Spellcraft skill checks to identify the nature of magical effects. You are also granted the ability to see mana present in all dwellers or imprinted onto objects, which allows you to identify the primary affinity of the mana and ignore the invisible condition of a dweller whose mana is in your line of sight.
+{: .art-body}
+
+**Mastery**{: .art-effect-label} If you activate Oculide 5 times, you can activate it without using Auga.
+{: .art-body .art-body-more}
+
+</div>
+
 ### Pierce
 
 <div class="art-card" markdown="1">
@@ -164,6 +184,32 @@ If the next attack you make hits, it ignores the **damage reduction** provided b
 - If you have Novice proficiency in Enhancement, you also ignore the target's resistance to damage.
 - With Expert proficiency, you also ignore immunity.
 - With Master proficiency, you also ignore absorption and reflection.
+{: .art-body-list}
+
+</div>
+
+### Reinforce
+<div class="art-card" markdown="1">
+
+**Reinforce**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Warrior · Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} 1 minute
+{: .art-tags .art-tags-last}
+
+You extend your mana to an object that you are wielding to enhance it. If the object is a weapon that you have a Proficiency rank with, you increase the damage that weapon deals by 1d6 per Proficiency rank. If that object isn't a weapon but has the same shape as a weapon that you have a Proficiency rank with, you can use the object as a weapon and its damage die becomes 1d6 per Proficiency rank + your Strength modifier.
+{: .art-body}
+
+If the object is a shield, it gains an additional 2 **DR** against physical damage.
+{: .art-body}
+
+**Mastery**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Expert proficiency in Enhancement, the duration increases to 1 hour.
+- With Master proficiency, the duration increases to 1 day.
+- With Legendary proficiency, the item becomes permanently altered. The item cannot be reinforced by this art's effect again.
 {: .art-body-list}
 
 </div>

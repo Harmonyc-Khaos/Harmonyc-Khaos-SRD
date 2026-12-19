@@ -52,7 +52,7 @@ Your Magic DC is equal to 8 + your **Willpower**{: .attr-wil} modifier + your Pr
 
 ### Proficiencies
 
-You gain Novice Proficiency in 2 Combat Proficiencies from the following list: Brawling, Grappling, Light Blades, Improvised Weapons or Thrown Weapons.
+You gain Novice Proficiency in 1 Combat Proficiency from the following list: Brawling, Grappling, Light Blades, Improvised Weapons or Thrown Weapons.
 <br>
 
 You gain Novice Proficiency in any 1 Movement Proficiency of your choice, you may only choose Flight if you are capable of using that type of movement.
