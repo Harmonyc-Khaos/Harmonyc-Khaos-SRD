@@ -293,7 +293,7 @@ Spell description goes here.
 **Sources**{: .spell-tag-label} Inherit · Reason
 {: .spell-tags .spell-tags-last}
 
-**Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Prima (**Novice**)
+**Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Transmutation (Novice)
 {: .spell-tags .spell-tags-last}
 
 **Cast Time**{: .spell-meta-label} ⬢
@@ -314,6 +314,9 @@ You condense your mana in the palm of your hand and transmute it into a flame mi
 **Overcast**{: .spell-overcast-label} By expending an additional ⬡, you can set the target ablaze, regardless of whether you hit or not. While ablaze, they take 1d4 fire damage at the end of each round until they use a ⬢ to put out the flames. If you score a critical strike or called shot against the target, the damage is increased to 2d4.
 {: .spell-overcast}
 
+**Potency**{: .spell-potency-label} The on hit damage of this spell increases by 1d8 per your Emission Proficiency rank above Novice.
+{: .spell-potency}
+
 </div>
 
 ### Frost Bolt
@@ -331,7 +334,7 @@ You condense your mana in the palm of your hand and transmute it into a flame mi
 **Sources**{: .spell-tag-label} Inherit · Reason
 {: .spell-tags .spell-tags-last}
 
-**Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Prima (**Novice**)
+**Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Transmutation (Novice)
 {: .spell-tags .spell-tags-last}
 
 **Cast Time**{: .spell-meta-label} ⬢
@@ -352,6 +355,9 @@ You condense the moisture in the atmosphere into a concentrated ice shard, you t
 **Overcast**{: .spell-overcast-label} By expending an additional ⬢, the target must make a Constitution save against your Magic DC. On a success the target's movement until the end of the next turn is reduced by 1. On a failure, the previous effect applies and the target becomes frostbitten. While frostbitten, all physical damage the target deals is reduced by 1d4. If the target critically fails the save, the movement is reduced by 2 sq instead and the 1d4 from the previous effect becomes 1d8.
 {: .spell-overcast}
 
+**Potency**{: .spell-potency-label} The on hit damage of this spell increases by 1d8 per your Emission Proficiency rank above Novice.
+{: .spell-potency}
+
 </div>
 
 ### Shock Bolt
@@ -369,7 +375,7 @@ You condense the moisture in the atmosphere into a concentrated ice shard, you t
 **Sources**{: .spell-tag-label} Inherit · Reason
 {: .spell-tags .spell-tags-last}
 
-**Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Prima (**Novice**)
+**Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Transmutation (Novice)
 {: .spell-tags .spell-tags-last}
 
 **Cast Time**{: .spell-meta-label} ⬢
@@ -389,6 +395,9 @@ You condense your mana at the tips of your fingers and discharge electricity out
 
 **Overcast**{: .spell-overcast-label} By expending an additional ⬢, the spell becomes an area of effect line spell that affects all dwellers inside the radius. The range spell attack instead becomes a Dexterity save for all targets against your Magic DC.
 {: .spell-overcast}
+
+**Potency**{: .spell-potency-label} The on hit damage of this spell increases by 1d8 per your Emission Proficiency rank above Novice.
+{: .spell-potency}
 
 </div>
 
@@ -544,7 +553,7 @@ You bless a dweller with an aura of wind that is barely visible and is heard as 
 **Sources**{: .spell-tag-label} Expression · Inherit · Reason
 {: .spell-tags}
 
-**Requirements**{: .spell-tag-label} 3 **Intelligence**{: .attr-int} · Emission (Novice) · Prima (Novice)
+**Requirements**{: .spell-tag-label} 3 **Intelligence**{: .attr-int} · Emission (Novice) · Transmutation (Novice)
 {: .spell-tags .spell-tags-last}
 
 **Cast Time**{: .spell-meta-label} ⬢⬢
