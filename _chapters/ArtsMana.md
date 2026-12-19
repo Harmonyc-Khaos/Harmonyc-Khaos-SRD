@@ -199,10 +199,10 @@ If the next attack you make hits, it ignores the **damage reduction** provided b
 **Duration**{: .art-tag-label} 1 minute
 {: .art-tags .art-tags-last}
 
-You extend your mana to an object that you are wielding to enhance it. If the object is a weapon that you have a Proficiency rank with, you increase the damage that weapon deals by 1d6 per Proficiency rank. If that object isn't a weapon but has the same shape as a weapon that you have a Proficiency rank with, you can use the object as a weapon and its damage die becomes 1d6 per Proficiency rank + your Strength modifier.
+You extend your mana to an object that you are wielding to enhance it. If the object is a weapon that you have a Proficiency rank with, you increase the damage that weapon deals by 1d6 per your Enhancement Proficiency rank. If that object isn't a weapon but has the same shape as a weapon that you have a Proficiency rank with, you can use the object as a weapon and its damage die becomes 1d6 per your Enhancement Proficiency rank + your Strength modifier.
 {: .art-body}
 
-If the object is a shield, it gains an additional 2 **DR** against physical damage.
+If the object is a shield, it gains an additional 2 **DR** against physical damage per your Enhancement Proficiency rank.
 {: .art-body}
 
 **Mastery**{: .art-effect-label}
@@ -311,7 +311,83 @@ Spell description goes here.
 You condense your mana in the palm of your hand and transmute it into a flame missile, you then hurl it at a target within range. Make a ranged spell attack, on a hit the target takes 1d8 fire damage.
 {: .spell-body}
 
-**Overcast**{: .spell-overcast-label} By expending an additional ⬡, you can set the target ablaze.
+**Overcast**{: .spell-overcast-label} By expending an additional ⬡, you can set the target ablaze, regardless of whether you hit or not. While ablaze, they take 1d4 fire damage at the end of each round until they use a ⬢ to put out the flames. If you score a critical strike or called shot against the target, the damage is increased to 2d4.
+{: .spell-overcast}
+
+</div>
+
+### Frost Bolt
+
+<div class="spell-card" markdown="1">
+
+**Frost Bolt**{: .spell-name} **Cantrip**{: .spell-tier}
+
+**School**{: .spell-tag-label} Transmutation · Emission
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Ice
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Inherit · Reason
+{: .spell-tags .spell-tags-last}
+
+**Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Prima (**Novice**)
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} 6 sq
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} Instant
+{: .spell-meta .spell-meta-last}
+
+You condense the moisture in the atmosphere into a concentrated ice shard, you then hurl it at a target within range. Make a ranged spell attack, on a hit the target takes 1d8 cold damage.
+{: .spell-body}
+
+**Overcast**{: .spell-overcast-label} By expending an additional ⬢, the target must make a Constitution save against your Magic DC. On a success the target's movement until the end of the next turn is reduced by 1. On a failure, the previous effect applies and the target becomes frostbitten. While frostbitten, all physical damage the target deals is reduced by 1d4. If the target critically fails the save, the movement is reduced by 2 sq instead and the 1d4 from the previous effect becomes 1d8.
+{: .spell-overcast}
+
+</div>
+
+### Shock Bolt
+
+<div class="spell-card" markdown="1">
+
+**Shock Bolt**{: .spell-name} **Cantrip**{: .spell-tier}
+
+**School**{: .spell-tag-label} Transmutation · Emission
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Lightning
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Inherit · Reason
+{: .spell-tags .spell-tags-last}
+
+**Requirements**{: .spell-tag-label} 5 **Intelligence**{: .attr-int} · Prima (**Novice**)
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} 6 sq
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} Instant
+{: .spell-meta .spell-meta-last}
+
+You condense your mana at the tips of your fingers and discharge electricity out of them pointed at a target within range. Make a ranged spell attack, on a hit the target takes 1d8 lightning damage.
+{: .spell-body}
+
+**Overcast**{: .spell-overcast-label} By expending an additional ⬢, the spell becomes an area of effect line spell that affects all dwellers inside the radius. The range spell attack instead becomes a Dexterity save for all targets against your Magic DC.
 {: .spell-overcast}
 
 </div>
@@ -430,7 +506,7 @@ If the value is 300 or higher, when you roll maximum damage with at least half o
 **Sources**{: .spell-tag-label} Divine · Expression · Inherit · Reason · Vow
 {: .spell-tags .spell-tags-last}
 
-**Requirements**{: .spell-tag-label} 10 **Intelligence**{: .attr-int} · Jump · Feather Fall
+**Requirements**{: .spell-tag-label} 10 **Intelligence**{: .attr-int} · Jump · Feather Fall · Prima (**Novice**)
 {: .spell-tags .spell-tags-last}
 
 **Cast Time**{: .spell-meta-label} ⬢
