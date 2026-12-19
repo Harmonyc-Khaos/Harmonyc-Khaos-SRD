@@ -119,7 +119,7 @@ You use mana to enhance your weapon's reach, sending out a flying air blade as y
 {: .art-body .art-body-more}
 - If you have Expert proficiency in Emission, the reach becomes 6 sq and the benefits from 'Air Slash' remain active until the end of this **R**{: .notation title="Round"}.
 - With Master proficiency, the reach becomes 12 sq and the duration of the previous effect remains active for 1 minute.
-- With Legendary proficiency, you can instead turn it into an area of effect line that targets all dwellers inside the radius. The melee weapon attack instead becomes an Agility save for all targets against your Maneuver DC. 
+- With Legendary proficiency, you can instead turn it into an area of effect line that targets all dwellers within the radius. The melee weapon attack instead becomes an Agility save for all targets against your Maneuver DC. 
 {: .art-body-list}
 
 </div>
@@ -413,7 +413,7 @@ You condense the moisture or cold in the atmosphere and surroundings into a conc
 You condense your mana at the tips of your fingers and discharge electricity out of them pointed at a target within range. Make a ranged spell attack, on a hit the target takes 1d8 lightning damage.
 {: .spell-body}
 
-**Overcast**{: .spell-overcast-label} By expending an additional ⬢, the spell becomes an area of effect line spell that affects all dwellers inside the radius. The range spell attack instead becomes a Dexterity save for all targets against your Magic DC.
+**Overcast**{: .spell-overcast-label} By expending an additional ⬢, the spell becomes an area of effect line spell that affects all dwellers within the radius. The range spell attack instead becomes a Dexterity save for all targets against your Magic DC.
 {: .spell-overcast}
 
 **Potency**{: .spell-potency-label} The on hit damage of this spell increases by 1d8 per your Emission Proficiency rank above Novice.
@@ -422,6 +422,50 @@ You condense your mana at the tips of your fingers and discharge electricity out
 </div>
 
 ## 1st Tier
+
+### Drain Touch
+
+<div class="spell-card" markdown="1">
+
+**Drain Touch**{: .spell-name} **1st Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Necromancy
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Life
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Inherit · Reason
+{: .spell-tags}
+
+**Requirements**{: .spell-tag-label} Aet (Novice)
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} Touch
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} Instant
+{: .spell-meta .spell-meta-last}
+
+You touch a dweller and drain its life energy, stealing it for yourself. Make a touch spell attack, on a hit you deal 1d8 necrotic damage to the target and regain hit points equal to the damage dealt.
+{: .spell-body}
+
+**Overcast**{: .spell-overcast-label} By expending an additional ⬡, you can use a free hand to instead heal another dweller within touch range. You must make another touch spell attack if the second target is unwilling.
+{: .spell-overcast}
+
+**Upcast**{: .spell-upcast-label} When you cast this spell at a tier above 1st, the amount of damage and healing increase by 1d8 per spell tier. As a 3rd-tier-spell... (WIP). As a 5th-tier-spell... (WIP). As a 7th-tier-spell... (WIP).
+{: .spell-upcast}
+
+**Potency**{: .spell-potency-label} If your Emission Proficiency rank is Novice or higher, you can instead make this spell an area of effect a 3 sq cone that targets all dwellers within the radius. The touch spell attack instead becomes a Willpower save for all targets against your Magic DC. If your Emission Proficiency rank is Expert or higher, you can instead make it a 6 sq cone. If your Emission Proficiency rank is Master or higher, you can instead make it a 12 sq cone.
+{: .spell-potency}
+
+</div>
 
 ### Feather Fall
 
@@ -573,7 +617,7 @@ You bless a dweller with an aura of wind that is barely visible and is heard as 
 **Sources**{: .spell-tag-label} Expression · Inherit · Reason
 {: .spell-tags}
 
-**Requirements**{: .spell-tag-label} 3 **Intelligence**{: .attr-int} · Emission (Novice) · Transmutation (Novice)
+**Requirements**{: .spell-tag-label} 3 **Intelligence**{: .attr-int} · Emission (Novice)
 {: .spell-tags .spell-tags-last}
 
 **Cast Time**{: .spell-meta-label} ⬢⬢
