@@ -105,11 +105,27 @@ You must maintain **concentration** to keep this effect active. Declaring an att
 
 **Charge**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
 
-**Requirements**{: .art-tag-label} None
+**Requirements**{: .art-tag-label} Enhancement (Novice)
 {: .art-tags .art-tags-last}
 
-If the next attack you make hits, it deals maximum damage.
+You use mana to enhance your physical prowess. If the next attack you make hits, it deals maximum damage.
 {: .art-body}
+
+</div>
+
+### Second Wind
+<div class="art-card" markdown="1">
+
+**Second Wind**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Warrior / Brawler · Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+You enhance your natural recovery using mana. You regain 1d10 + your level hit points.
+{: .art-body}
+
+**Mana Sink**{: .art-effect-label} You can expend an additional amount of mana to increase the healing by 1d10 per additional mana point spent.
+{: .art-body .art-body-more}
 
 </div>
 
@@ -145,6 +161,22 @@ If the next attack you make hits, it ignores the **damage reduction** provided b
 
 Make an attack with a weapon that you are wielding. That attack's range increases by 1 sq and deals an additional amount of damage equal to your weapon's average damage. If you make a Called Shot with this attack, it has no penalties to your accuracy.
 {: .art-body}
+
+</div>
+
+### Jump
+<div class="art-card" markdown="1">
+
+**Jump**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label}Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+You enhance your legs with mana to propel yourself. You jump 6 sq in any direction without touching the ground. You must land on a solid stable surface or you fall at the end of your turn.
+{: .art-body}
+
+**Mana Sink**{: .art-effect-label} You can expend an additional amount of mana to increase the distance by 2 sq per additional mana point spent.
+{: .art-body .art-body-more}
 
 </div>
 
@@ -426,5 +458,81 @@ When you cast this version of the spell with Overcast, you can target any number
 
 If the value is 300 or higher, when you roll maximum damage with at least half of your damage die for this spell on a target dweller(s), you grant that target(s) 1 level of Fatigue and the target of the healing is granted a 'Vile Recovery' token. While a dweller has this token, they are granted +1 to all their rolls and effects that apply their DC to other dwellers per token. At the end of a rest, all 'Vile Recovery' tokens are lost. If you deal maximum damage instead, the target is granted 2 levels of Fatigue and the target of the healing is granted 2 'Vile Recovery' tokens.
 {: .spell-karmic}
+
+</div>
+
+### Feather Fall
+
+<div class="spell-card" markdown="1">
+
+**Feather Fall**{: .spell-name} **1st Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Transmutation
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Air
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Divine · Expression · Inherit · Reason · Vow
+{: .spell-tags .spell-tags-last}
+
+**Requirements**{: .spell-tag-label} 7 **Intelligence**{: .attr-int}
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ▶⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} 6 sq
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} 1 minute
+{: .spell-meta .spell-meta-last}
+
+You target a falling dweller or object. You enhance the buoyancy of the air around the target, breaking their fall. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
+{: .spell-body}
+
+**Overcast**{: .spell-overcast-label} You can cast this spell as a ⬢⬢ action instead to grant the benefits of 'Feather Fall' to all dwellers of your choice within 3 sq of you and its effects only end after the duration.
+{: .spell-overcast}
+
+</div>
+
+### Leap
+
+<div class="spell-card" markdown="1">
+
+**Leap**{: .spell-name} **1st Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Enhancement · Transmutation
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Air
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Divine · Expression · Inherit · Reason · Vow
+{: .spell-tags .spell-tags-last}
+
+**Requirements**{: .spell-tag-label} 10 **Intelligence**{: .attr-int} · Jump · Feather Fall
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} Touch
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} 1 minute
+{: .spell-meta .spell-meta-last}
+
+You bless a dweller with an aura of wind that is barely visible and is heard as a constant gust around the target, granting them ability to perform a soaring leap. Until the end of this spell's duration, they can, as a ⏣ action during their turn, jump 6 sq in any direction without touching the ground. While under the effect of this spell, a dweller is immune to fall damage. The spell ends early when the target lands on a solid stable surface.
+{: .spell-body}
+
+**Mana Sink**{: .spell-sink-label} You can expend an additional amount of mana to increase the distance of the jump by 2 sq per additional mana point spent.
+{: .spell-sink}
 
 </div>

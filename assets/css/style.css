@@ -502,15 +502,6 @@ body {
   margin-right: 0;
 }
 
-.chapter .art-action {
-  font-size: 1.6rem;
-  line-height: 1;
-  color: #e8b3ff;
-  background: none;
-  padding: 0;
-  border-radius: 0;
-}
-
 .chapter .art-tags {
   background: #130818;
   margin: 0;
