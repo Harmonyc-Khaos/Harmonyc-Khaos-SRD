@@ -104,6 +104,26 @@ You must maintain **concentration** to keep this effect active. Declaring an att
 
 ## 1st Tier
 
+### Air Slash
+<div class="art-card" markdown="1">
+
+**Air Slash**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Warrior · Emission (Novice)
+{: .art-tags .art-tags-last}
+
+You use mana to enhance your weapon's reach, sending out a flying air blade as you swing. The next weapon attack that you make with 'Light Blades', 'Versatile Blades' or 'Heavy Blades' gains a reach of 3 sq and you can choose to make it deal force damage instead.
+{: .art-body}
+
+**Mastery**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Expert proficiency in Emission, the reach becomes 6 sq and the benefits from 'Air Slash' remain active until the end of this **R**{: .notation title="Round"}.
+- With Master proficiency, the reach becomes 12 sq and the duration of the previous effect remains active for 1 minute.
+- With Legendary proficiency, you can instead turn it into an area of effect line that targets all dwellers inside the radius. The melee weapon attack instead becomes an Agility save for all targets against your Maneuver DC. 
+{: .art-body-list}
+
+</div>
+
 ### Charge
 <div class="art-card" markdown="1">
 
@@ -343,13 +363,13 @@ You condense your mana in the palm of your hand and transmute it into a flame mi
 **Range**{: .spell-meta-label} 6 sq
 {: .spell-meta}
 
-**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"} **C**{: .notation title="Conditional"} (Being present in a non-desert area)
 {: .spell-meta}
 
 **Duration**{: .spell-meta-label} Instant
 {: .spell-meta .spell-meta-last}
 
-You condense the moisture in the atmosphere into a concentrated ice shard, you then hurl it at a target within range. Make a ranged spell attack, on a hit the target takes 1d8 cold damage.
+You condense the moisture or cold in the atmosphere and surroundings into a concentrated ice shard, you then hurl it at a target within range. Make a ranged spell attack, on a hit the target takes 1d8 cold damage.
 {: .spell-body}
 
 **Overcast**{: .spell-overcast-label} By expending an additional ⬢, the target must make a Constitution save against your Magic DC. On a success the target's movement until the end of the next turn is reduced by 1. On a failure, the previous effect applies and the target becomes frostbitten. While frostbitten, all physical damage the target deals is reduced by 1d4. If the target critically fails the save, the movement is reduced by 2 sq instead and the 1d4 from the previous effect becomes 1d8.
@@ -640,6 +660,8 @@ When an attack is declared against you or targets an area that includes you, you
 {: .spell-drawback}
 
 </div>
+
+### 
 
 ## 2nd Tier
 
