@@ -112,7 +112,7 @@ You must maintain **concentration** to keep this effect active. Declaring an att
 **Requirements**{: .art-tag-label} Warrior · Emission (Novice)
 {: .art-tags .art-tags-last}
 
-You use mana to enhance your weapon's reach, sending out a flying air blade as you swing. The next weapon attack that you make with 'Light Blades', 'Versatile Blades' or 'Heavy Blades' gains a reach of 3 sq and you can choose to make it deal force damage instead.
+You use mana to enhance your weapon's reach, sending out a flying air blade as you swing. The next weapon attack that you make that deals slashing damage gains a reach of 3 sq and you can choose to make it deal force damage instead.
 {: .art-body}
 
 **Potency**{: .art-effect-label}
