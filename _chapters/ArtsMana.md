@@ -295,7 +295,7 @@ You enhance your natural recovery using mana. You regain 1d10 + your level hit p
 **Requirements**{: .art-tag-label} Illusion (Novice)
 {: .art-tags .art-tags-last}
 
-**Duration**{: .art-tag-label} 1 **R**{: .notation title="Round"}
+**Duration**{: .art-tag-label} **R**{: .notation title="Round"}
 {: .art-tags .art-tags-last}
 
 You weave a cloak of invisibility around yourself or an object that you touch, the target gains the invisible condition. If the target of this effect moves, you must expend a ⬡ per moved sq to maintain the invisible condition, otherwise losing it. If you make an attack with an object that is invisible, the object loses invisibility after the attack. Invisible objects grant the target of their attack a -2 to Evasion.
