@@ -247,6 +247,26 @@ If the object is a shield or is used as one, it gains additional **DR** against 
 
 </div>
 
+### Retrieve
+
+**Retrieve**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Manipulation (Novice)
+{: .art-tags .art-tags-last}
+
+**Range**{: .art-tag-label} 3 sq
+{: .art-tags .art-tags-last}
+
+You recall back an object that you've wielded before into your hand. If you have a free-hand, you may teleport an object that you've wielded in the past minute back into your hand.
+{: .art-body}
+
+**Potency**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Expert proficiency in Manipulation, the range increases to 6 sq and the effect's time window is increased to 1 hour.
+- With Master proficiency, the range increases to 12 sq and the effect's time window is increased to 1 day.
+- With Legendary proficiency, the range increases to 24 sq you may recall the item if you've ever touched it.
+{: .art-body-list}
+
 ### Second Wind
 <div class="art-card" markdown="1">
 
