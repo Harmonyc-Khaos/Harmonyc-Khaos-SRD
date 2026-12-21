@@ -248,8 +248,7 @@ If the object is a shield or is used as one, it gains additional **DR** against 
 </div>
 
 ### Retrieve
-
-<div>
+<div class="art-card" markdown="1">
 
 **Retrieve**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
 
@@ -269,7 +268,7 @@ You recall back an object that you've wielded before into your hand. If you have
 - With Legendary proficiency, the range increases to 24 sq you may recall the item if you've ever touched it.
 {: .art-body-list}
 
-<div>
+</div>
 
 ### Second Wind
 <div class="art-card" markdown="1">
