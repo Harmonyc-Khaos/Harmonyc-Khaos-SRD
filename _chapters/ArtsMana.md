@@ -249,6 +249,8 @@ If the object is a shield or is used as one, it gains additional **DR** against 
 
 ### Retrieve
 
+<div>
+
 **Retrieve**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
 
 **Requirements**{: .art-tag-label} Manipulation (Novice)
@@ -266,6 +268,8 @@ You recall back an object that you've wielded before into your hand. If you have
 - With Master proficiency, the range increases to 12 sq and the effect's time window is increased to 1 day.
 - With Legendary proficiency, the range increases to 24 sq you may recall the item if you've ever touched it.
 {: .art-body-list}
+
+<div>
 
 ### Second Wind
 <div class="art-card" markdown="1">
