@@ -671,7 +671,7 @@ If the value is 300 or higher, when you roll maximum damage with at least half o
 
 **Leap**{: .spell-name} **1st Tier**{: .spell-tier}
 
-**School**{: .spell-tag-label} Enhancement · Transmutation
+**School**{: .spell-tag-label} Transmutation
 {: .spell-tags}
 
 **Affinity**{: .spell-tag-label} Air
