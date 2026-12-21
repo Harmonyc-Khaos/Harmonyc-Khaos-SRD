@@ -124,6 +124,22 @@ You use mana to enhance your weapon's reach, sending out a flying air blade as y
 
 </div>
 
+### Dash
+<div class="art-card" markdown="1">
+
+**Dash**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+You can take this action as a ⬢ Rebuttal.
+{: .art-body}
+
+You take the Step action but can instead move a distance up to your base movement speed.
+{: .art-body}
+
+</div>
+
 ### Charge
 <div class="art-card" markdown="1">
 
@@ -306,7 +322,7 @@ You weave mana into your words which you use to taunt a dweller that can hear an
 **Potency**{: .art-effect-label}
 {: .art-body .art-body-more}
 - If you have Expert proficiency in Vesperian, the range increases to 12 sq.
-- With Master proficiency, you can use any language to insult any dweller.
+- With Master proficiency, you can use any language to insult any dweller that can hear you.
 - With Legendary proficiency, on a critical failure they can only use their actions to either sprint towards you or strike you.
 {: .art-body-list}
 
