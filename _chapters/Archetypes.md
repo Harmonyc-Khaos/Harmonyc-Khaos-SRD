@@ -80,7 +80,7 @@ When choosing this Archetype, you must pick an **Ancestor**, one whose traits yo
 
 ### Features
 
-You learn two Principles and one 1st Tier Arts of your choice.
+You learn two Principles and one 1st Tier Art of your choice.
 <br>
 
 You learn two Cantrips and two 1st Tier Spells whose **Affinity** is the same as yours.
