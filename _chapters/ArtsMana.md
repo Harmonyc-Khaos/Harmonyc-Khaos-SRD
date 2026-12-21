@@ -667,7 +667,7 @@ If your **Intelligence**{: .attr-int} modifier is negative, you subtract the num
 
 **Shield**{: .spell-name} **1st Tier**{: .spell-tier}
 
-**School**{: .spell-tag-label} Enhancement
+**School**{: .spell-tag-label} Conjuration
 {: .spell-tags}
 
 **Affinity**{: .spell-tag-label} Arcane
@@ -691,7 +691,7 @@ If your **Intelligence**{: .attr-int} modifier is negative, you subtract the num
 **Duration**{: .spell-meta-label} **R**{: .notation title="Round"}
 {: .spell-meta .spell-meta-last}
 
-When an attack is declared against you or targets an area that includes you, you can react by activating this spell without paying its Mana Cost. While active, whenever you take damage, you can pay the Mana Cost to reduce that damage by an amount equal to your Magic modifier. The DR is reduced by half (rounded down) if the damage type of the attack is Slashing, Piercing or Bludgeoning.
+You weave your mana into a solid shape that reacts to protect you from harm. When an attack is declared against you or targets an area that includes you, you can react by activating this spell without paying its Mana Cost. While active, whenever you take damage, you can pay the Mana Cost to reduce that damage by an amount equal to your Magic modifier. The DR is reduced by half (rounded down) if the damage type of the attack is Slashing, Piercing or Bludgeoning.
 {: .spell-body}
 
 **Overcast**{: .spell-overcast-label} If you have Expert Proficiency in Emission, you can expend an additional ⬢ to grant the benefits of 'Shield' to all dwellers within 1 sq of you.
