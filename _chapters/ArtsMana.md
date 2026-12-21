@@ -137,6 +137,19 @@ You use mana to enhance your physical prowess. If the next attack you make hits,
 
 </div>
 
+### Flash
+<div class="art-card" markdown="1">
+
+**Flash**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Emission (Novice)
+{: .art-tags .art-tags-last}
+
+You distort space around you to shift to a location that you can see. You teleport a number of sq up to your movement speed. Your movement for the turn is reduced by the amount that you teleport. You cannot use this art if your current movement speed is 0.
+{: .art-body}
+
+</div>
+
 ### Jump
 <div class="art-card" markdown="1">
 
@@ -219,10 +232,10 @@ If the next attack you make hits, it ignores the **damage reduction** provided b
 **Duration**{: .art-tag-label} 1 minute
 {: .art-tags .art-tags-last}
 
-You extend your mana to an object that you are wielding to enhance it. If the object is a weapon that you have a Proficiency rank with, you increase the damage that weapon deals by 1d6 per your Enhancement Proficiency rank. If that object isn't a weapon but has the same shape as a weapon that you have a Proficiency rank with, you can use the object as a weapon and its damage die becomes 1d6 per your Enhancement Proficiency rank + your Strength modifier.
+You extend your mana to an object that you are wielding to enhance it. If the object is a weapon that you have Proficiency with, you increase the damage that weapon deals by 1d6 per your Enhancement Proficiency rank. If that object isn't a weapon but has the same shape as a weapon that you have a Proficiency with, you can use the object as a weapon and its damage die becomes 1d6 per your Enhancement Proficiency rank + your Strength modifier.
 {: .art-body}
 
-If the object is a shield, it gains an additional 2 **DR** against physical damage per your Enhancement Proficiency rank.
+If the object is a shield or is used as one, it gains additional **DR** against physical damage equal to your Proficiency modifier.
 {: .art-body}
 
 **Potency**{: .art-effect-label}
@@ -247,6 +260,29 @@ You enhance your natural recovery using mana. You regain 1d10 + your level hit p
 
 **Mana Sink**{: .art-effect-label} You can expend an additional amount of mana to increase the healing by 1d10 per additional mana point spent.
 {: .art-body .art-body-more}
+
+</div>
+
+### Vanish
+<div class="art-card" markdown="1">
+
+**Vanish**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Illusion (Novice)
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} 1 **R**{: .notation title="Round"}
+{: .art-tags .art-tags-last}
+
+You weave a cloak of invisibility around yourself or an object that you touch, the target gains the invisible condition. If the target of this effect moves, you must expend a ⬡ per moved sq to maintain the invisible condition, otherwise losing it. If you make an attack with an object that is invisible, the object loses invisibility after the attack. Invisible objects grant the target of their attack a -2 to Evasion.
+{: .art-body}
+
+**Potency**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Expert proficiency in Illusion, the duration increases to 1 minute. Objects that you turn invisible no longer lose their invisbility after an attack if you expend a ⬡ after the attack.
+- With Master proficiency, the duration increases to 1 hour. You can apply 'Vanish' to magical effects that you create and they count as objects.
+- With Legendary proficiency, the target becomes permanently invisible until it either moves or makes/is used to make an attack.
+{: .art-body-list}
 
 </div>
 
@@ -635,7 +671,7 @@ You bless a dweller with an aura of wind that is barely visible and is heard as 
 You manifest your Mana as 3 projectiles of pure magical energy and fire each of them at a target(s) of your choice within range. Each target you choose takes 1d4 force damage for each projectile, adding up if multiple projectiles target one dweller.
 {: .spell-body}
 
-For each Proficiency Rank above Novice that you have in Emission, the range of this spell increases by 3 m.
+For each Proficiency Rank above Novice that you have in Emission, the range of this spell increases by 2 sq.
 {: .spell-body}
 
 If your **Intelligence**{: .attr-int} modifier is negative, you subtract the number of projectiles you manifest by that amount.
@@ -694,7 +730,7 @@ If your **Intelligence**{: .attr-int} modifier is negative, you subtract the num
 You weave your mana into a solid shape that reacts to protect you from harm. When an attack is declared against you or targets an area that includes you, you can react by activating this spell without paying its Mana Cost. While active, whenever you take damage, you can pay the Mana Cost to reduce that damage by an amount equal to your Magic modifier. The DR is reduced by half (rounded down) if the damage type of the attack is Slashing, Piercing or Bludgeoning.
 {: .spell-body}
 
-**Overcast**{: .spell-overcast-label} If you have Expert Proficiency in Emission, you can expend an additional ⬢ to grant the benefits of 'Shield' to all dwellers within 1 sq of you.
+**Overcast**{: .spell-overcast-label} If you have Expert Proficiency in Emission, you can expend an additional ⬢ to grant the benefits of 'Shield' to all dwellers within 1 sq of you when you pay its Mana Cost.
 {: .spell-overcast}
 
 **Mana Sink**{: .spell-sink-label}  You can expend an additional amount of mana to increase the amount of DR provided by the spell. The damage reduction is multiplied by the amount of mana expended.
@@ -705,9 +741,85 @@ You weave your mana into a solid shape that reacts to protect you from harm. Whe
 
 </div>
 
-### 
+### Swiftness
+
+<div class="spell-card" markdown="1">
+
+**Swiftness**{: .spell-name} **1st Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Transmutation
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Air
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Expression · Inherit · Reason
+{: .spell-tags .spell-tags-last}
+
+**Requirements**{: .spell-tag-label} None
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} Touch
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} 1 minute
+{: .spell-meta .spell-meta-last}
+
+You decrease air resistance around a target, allowing them to move quicker. While under the effect of this spell, a dweller's base movement speed is increased by 2 sq.
+{: .spell-body}
+
+**Overcast**{: .spell-overcast-label} You can cast this spell as a ⬢⬢ action instead to grant the benefits of 'Swiftness' to all dwellers of your choice within 1 sq.
+{: .spell-overcast}
+
+</div>
+
+###
 
 ## 2nd Tier
+
+### Warp
+
+<div class="spell-card" markdown="1">
+
+**Warp**{: .spell-name} **2nd Tier**{: .spell-tier}
+
+**School**{: .spell-tag-label} Emission
+{: .spell-tags}
+
+**Affinity**{: .spell-tag-label} Dark
+{: .spell-tags}
+
+**Sources**{: .spell-tag-label} Inherit · Reason
+{: .spell-tags .spell-tags-last}
+
+**Requirements**{: .spell-tag-label} 12 **Intelligence**{: .attr-int} · 7 **Spirit**{: .attr-spi}
+{: .spell-tags .spell-tags-last}
+
+**Cast Time**{: .spell-meta-label} ⬢
+{: .spell-meta}
+
+**Range**{: .spell-meta-label} Touch
+{: .spell-meta}
+
+**Components**{: .spell-meta-label} **V**{: .notation title="Verbal"} **S**{: .notation title="Somatic"}
+{: .spell-meta}
+
+**Duration**{: .spell-meta-label} Instant
+{: .spell-meta .spell-meta-last}
+
+You open a rift in space and connect two points. A dweller you touch is teleported a number of sq up to your Magic modifier (min 1). If the target is unwilling you must make a touch spell attack against the target.
+{: .spell-body}
+
+**Potency**{: .spell-potency-label} If you have Proficiency in Emission, you can increase the teleportation distance by your Proficiency's modifier.
+{: .spell-potency}
+
+</div>
 
 ## 3rd Tier
 
