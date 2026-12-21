@@ -166,6 +166,22 @@ You distort space around you to shift to a location that you can see. You telepo
 
 </div>
 
+### Ghost
+<div class="art-card" markdown="1">
+
+**Ghost**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Transmutation (Novice)
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} **R**{: .notation title="Round"}
+{: .art-tags .art-tags-last}
+
+You weave a veil of mana around yourself that allows you to swiftly move and phase through other dwellers. While active, your base movement speed is doubled, you make no sound while walking and you can pass through other dwellers' space. You cannot end your movement inside the same space as another dweller. This effect ends early if you make an attack.
+{: .art-body}
+
+</div>
+
 ### Jump
 <div class="art-card" markdown="1">
 
