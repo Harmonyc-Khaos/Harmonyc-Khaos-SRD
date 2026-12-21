@@ -286,6 +286,32 @@ You enhance your natural recovery using mana. You regain 1d10 + your level hit p
 
 </div>
 
+### Taunt
+<div class="art-card" markdown="1">
+
+**Taunt**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Vesperian (Novice)
+{: .art-tags .art-tags-last}
+
+**Range**{: .art-tag-label} 6 sq
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} **R**{: .notation title="Round"}
+{: .art-tags .art-tags-last}
+
+You weave mana into your words which you use to taunt a dweller that can hear and understand the language that you choose to speak. Make a Proficiency check that uses the Intelligence or Charisma attributes. The target must make a Willpower save against the result of your check. On a failure, they have disadvantage on attacks against dwellers other than yourself and cannot target other dwellers with effects if those don't include you as a target. On a critical fail, on their turn they are also forced to move closer towards you and spend their actions to move as close to you as possible first.
+{: .art-body}
+
+**Potency**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Expert proficiency in Vesperian, the range increases to 12 sq.
+- With Master proficiency, you can use any language to insult any dweller.
+- With Legendary proficiency, on a critical failure they can only use their actions to either sprint towards you or strike you.
+{: .art-body-list}
+
+</div>
+
 ### Vanish
 <div class="art-card" markdown="1">
 
@@ -363,7 +389,7 @@ Spell description goes here.
 
 **Fire Bolt**{: .spell-name} **Cantrip**{: .spell-tier}
 
-**School**{: .spell-tag-label} Transmutation · Emission
+**School**{: .spell-tag-label} Emission
 {: .spell-tags}
 
 **Affinity**{: .spell-tag-label} Fire
@@ -404,7 +430,7 @@ You condense your mana in the palm of your hand and transmute it into a flame mi
 
 **Frost Bolt**{: .spell-name} **Cantrip**{: .spell-tier}
 
-**School**{: .spell-tag-label} Transmutation · Emission
+**School**{: .spell-tag-label} Emission
 {: .spell-tags}
 
 **Affinity**{: .spell-tag-label} Ice
@@ -445,7 +471,7 @@ You condense the moisture or cold in the atmosphere and surroundings into a conc
 
 **Shock Bolt**{: .spell-name} **Cantrip**{: .spell-tier}
 
-**School**{: .spell-tag-label} Transmutation · Emission
+**School**{: .spell-tag-label} Emission
 {: .spell-tags}
 
 **Affinity**{: .spell-tag-label} Lightning
@@ -726,7 +752,7 @@ If your **Intelligence**{: .attr-int} modifier is negative, you subtract the num
 
 **Shield**{: .spell-name} **1st Tier**{: .spell-tier}
 
-**School**{: .spell-tag-label} Conjuration
+**School**{: .spell-tag-label} Emission
 {: .spell-tags}
 
 **Affinity**{: .spell-tag-label} Arcane

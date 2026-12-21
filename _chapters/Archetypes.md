@@ -32,6 +32,49 @@ During your journey in Haros, your archetype and the titles that share a lineage
 
 ## The Mage
 
+> (WIP)
+
+(WIP)
+
+### Stats
+
+You gain an additional +1 to **Intelligence**{: .attr-agi}, **Spirit**{: .attr-spi} and **Willpower**{: .attr-wil}.
+
+You gain 4 additional Health Points + your **Constitution**{: .attr-con} modifier. On a level up, you gain an additional 1d4 + your **Constitution**{: .attr-con} modifier Health points. You gain an additional amount of Mana Points equal to your **Spirit**{: .attr-wil} modifier.
+
+Your Maneuver DC is equal to 8 + your **Dexterity**{: .attr-str} modifier + your Proficiency modifier.
+
+Your Magic DC is equal to 8 + your **Intelligence**{: .attr-wil} modifier + your Proficiency modifier.
+
+### Proficiencies
+
+You gain Novice Proficiency in Light Blades.
+<br>
+
+You gain 4 Novice Skill Proficiencies of your choice that utilize either the Intelligence, Spirit or Willpower attributes. Alternatively, you can forego 2 of those to increase your rank to **Expert** proficiency in any skill of your choice which you already have Novice Proficiency in from another source and that uses one of the aforementioned attributes.
+<br>
+
+You gain Novice Proficiency in **Intelligence**{: .attr-agi}, **Spirit**{: .attr-spi} and **Willpower**{: .attr-wil}.
+<br>
+
+You gain Novice Proficiency in your Maneuver and Magic DCs.
+
+### Magic Knowledge
+
+The **Source** of your magic is **Reason**.
+
+When choosing this Archetype, you gain 3 Novice Magic Proficiencies of your choice, alternatively, you can choose to instead gain 1 Expert Magic Proficiency.
+
+### Features
+
+You learn two Principles and one 1st Tier Art of your choice.
+<br>
+
+You learn two Cantrips and two 1st Tier Spells from your Source.
+<br>
+
+You gain 1 Feature of your choice. At 4th, 8th, 12th, 16th, 20th, 24th, 28th, 32nd, 34th, 36th, 40th levels, you gain another Feature of your choice.
+
 ## The Rogue
 
 ## The Scion
@@ -42,7 +85,7 @@ During your journey in Haros, your archetype and the titles that share a lineage
 
 ### Stats
 
-You gain an additional +1 to **Willpower**{: .attr-wil}, **Spirit**{: .attr-spi} and **Charisma**{: .attr-cha}.
+You gain an additional +1 to **Spirit**{: .attr-spi}, **Willpower**{: .attr-wil} and **Charisma**{: .attr-cha}.
 
 You gain 4 additional Health Points + your **Constitution**{: .attr-con} modifier. On a level up, you gain an additional 1d4 + your **Constitution**{: .attr-con} modifier Health points. You gain an additional amount of Mana Points equal to your **Spirit**{: .attr-wil} modifier.
 
@@ -61,7 +104,7 @@ You gain Novice Proficiency in any 1 Movement Proficiency of your choice, you ma
 You gain 4 Novice Skill Proficiencies of your choice including at least 2 that utilize either the Willpower, Spirit or Charisma attributes. Alternatively, you can forego 2 of those to increase your rank to **Expert** proficiency in any skill of your choice which you already have Novice Proficiency in from another source.
 <br>
 
-You gain Novice Proficiency in **Willpower**{: .attr-wil}, **Spirit**{: .attr-spi} and **Charisma**{: .attr-cha} Saves.
+You gain Novice Proficiency in **Spirit**{: .attr-spi}, **Willpower**{: .attr-wil} and **Charisma**{: .attr-cha} Saves.
 <br>
 
 You gain Novice Proficiency in your Maneuver and Magic DCs.
@@ -83,7 +126,7 @@ When choosing this Archetype, you must pick an **Ancestor**, one whose traits yo
 You learn two Principles and one 1st Tier Art of your choice.
 <br>
 
-You learn two Cantrips and two 1st Tier Spells whose **Affinity** is the same as yours.
+You learn two Cantrips and two 1st Tier Spells from your Source whose **Affinity** is the same as yours.
 <br>
 
 You gain 1 Feature of your choice. At 4th, 8th, 12th, 16th, 20th, 24th, 28th, 32nd, 34th, 36th, 40th levels, you gain another Feature of your choice.
