@@ -124,6 +124,45 @@ You use mana to enhance your weapon's reach, sending out a flying air blade as y
 
 </div>
 
+### Charge
+<div class="art-card" markdown="1">
+
+**Charge**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+You use mana to enhance your physical prowess. If the next attack you make hits, it deals maximum damage.
+{: .art-body}
+
+</div>
+
+### Charm
+<div class="art-card" markdown="1">
+
+**Charm**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Vesperian (Novice)
+{: .art-tags .art-tags-last}
+
+**Range**{: .art-tag-label} 6 sq
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} **R**{: .notation title="Round"}
+{: .art-tags .art-tags-last}
+
+You weave mana into sweet words meant to destabilize a dweller that can hear and understand the language that you choose to speak. Make a Proficiency check that uses the Charisma attribute. The target must make a Charisma save against the result of your check. On a failure, all damage they deal against you is reduced by your Vesperian Proficiency modifier. On a critical fail, when they start their turn while under this effect, they must make a coin flip an call it. On a failure, they spend a ⬢ while looking at you, infatuated by you. They must be able to see you for this effect to take place.
+{: .art-body}
+
+**Potency**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Expert proficiency in Vesperian, the range increases to 12 sq.
+- With Master proficiency, you can use any language to insult any dweller that can hear you.
+- With Legendary proficiency, on a critical failure they also become **Charmed**. While under this charm, they cannot choose you as target of an attack or include you as a target in any area of effect with a negative effect.
+{: .art-body-list}
+
+</div>
+
 ### Dash
 <div class="art-card" markdown="1">
 
@@ -140,19 +179,6 @@ You take the Step action but can instead move a distance up to your base movemen
 
 </div>
 
-### Charge
-<div class="art-card" markdown="1">
-
-**Charge**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
-
-**Requirements**{: .art-tag-label} Enhancement (Novice)
-{: .art-tags .art-tags-last}
-
-You use mana to enhance your physical prowess. If the next attack you make hits, it deals maximum damage.
-{: .art-body}
-
-</div>
-
 ### Flash
 <div class="art-card" markdown="1">
 
@@ -162,6 +188,54 @@ You use mana to enhance your physical prowess. If the next attack you make hits,
 {: .art-tags .art-tags-last}
 
 You distort space around you to shift to a location that you can see. You teleport a number of sq up to your movement speed. Your movement for the turn is reduced by the amount that you teleport. You cannot use this art if your current movement speed is 0.
+{: .art-body}
+
+</div>
+
+### Fortify Agility
+<div class="art-card" markdown="1">
+
+**Fortify Agility**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} **3** **R**{: .notation title="Round"}
+{: .art-tags .art-tags-last}
+
+You flow mana through your body to enhance your agility. While active, you gain a bonus to your accuracy and to your evasion equal to your Enhancement Proficiency modifier.
+{: .art-body}
+
+</div>
+
+### Fortify Endurance
+<div class="art-card" markdown="1">
+
+**Fortify Endurance**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} **3** **R**{: .notation title="Round"}
+{: .art-tags .art-tags-last}
+
+You flow mana through your body to enhance your body's defenses. While active, you gain a bonus to your DR against all physical damage types equal to your Enhancement Proficiency modifier.
+{: .art-body}
+
+</div>
+
+### Fortify Might
+<div class="art-card" markdown="1">
+
+**Fortify Might**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} **3** **R**{: .notation title="Round"}
+{: .art-tags .art-tags-last}
+
+You flow mana through your body to enhance the power of your blows. While active, you gain a bonus to your physical damage equal to your Enhancement Proficiency modifier.
 {: .art-body}
 
 </div>
