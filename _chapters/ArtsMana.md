@@ -124,6 +124,22 @@ You use mana to enhance your weapon's reach, sending out a flying air blade as y
 
 </div>
 
+### Analyze
+<div class="art-card" markdown="1">
+
+**Analyze**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Oculide · Divination (Novice)
+{: .art-tags .art-tags-last}
+
+You briefly glance at a target dweller and analyze their mana. If 'Oculide' is active, this art becomes a ⬡ action.
+{: .art-body}
+
+You learn one damage type that they are weak to or have a resistance or immunity to (your choice). If there are multiple options, the Game Master chooses which one to reveal.
+{: .art-body}
+
+</div>
+
 ### Camouflage
 <div class="art-card" markdown="1">
 
@@ -302,6 +318,31 @@ You empower your weapon and strike as you move. Take the Step action towards a d
 
 </div>
 
+### Monitor
+
+<div class="art-card" markdown="1">
+
+**Monitor**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} 7 **Intelligence**{: .attr-str} · Divination (Novice)
+{: .art-tags .art-tags-last}
+
+**Range**{: .art-tag-label} Touch
+{: .art-tags .art-tags-last}
+
+You touch a target and plant your mana in them. If the target is unwilling you must make a touch spell attack against them. While they are within 20 sq of you, you know their exact location. If they move beyond that distance, you only know in which general direction they are until they enter your range again.
+{: .art-body}
+
+**Potency**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Novice proficiency in Emission, the range to activate this art becomes half of the range that you can sense them, provided that you can see them.
+- With Expert proficiency, the range that you can sense them increases to 40 sq.
+- With Master proficiency, the range that you can sense them increases to 80 sq.
+- With Legendary proficiency, the range that you can sense them increases to 160 sq.
+{: .art-body-list}
+
+</div>
+
 ### Oculide
 
 <div class="art-card" markdown="1">
@@ -353,6 +394,53 @@ You empower your attack with the ability to pierce through defenses. If the next
 - If you have Novice proficiency in Enhancement, you also ignore the target's resistance to damage.
 - With Expert proficiency, you also ignore immunity.
 - With Master proficiency, you also ignore absorption and reflection.
+{: .art-body-list}
+
+</div>
+
+### Pull
+
+<div class="art-card" markdown="1">
+
+**Pull**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} 7 **Willpower**{: .attr-wil} · Manipulation
+{: .art-tags .art-tags-last}
+
+**Range**{: .art-tag-label} 3 sq
+{: .art-tags .art-tags-last}
+
+You force your will upon another dweller and push them towards. The target must make a Strength save, on a failure they are pushed towards you 1 sq. On a critical failure, they become Off-Guard as well.
+{: .art-body}
+
+**Potency**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Novice proficiency in Emission, the range is increased to 6 sq.
+- With Expert proficiency, the range is increased to 12 sq.
+{: .art-body-list}
+
+</div>
+
+### Push
+
+<div class="art-card" markdown="1">
+
+**Push**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} 7 **Willpower**{: .attr-wil} · Manipulation
+{: .art-tags .art-tags-last}
+
+**Range**{: .art-tag-label} Touch
+{: .art-tags .art-tags-last}
+
+You force your will upon another dweller and push them back. The target must make a Strength save, on a failure they are pushed back 1 sq. On a critical failure, they fall prone as well.
+{: .art-body}
+
+**Potency**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Novice proficiency in Emission, the range is increased to 3 sq.
+- With Expert proficiency, the range is increased to 6 sq.
+- With Master proficiency, the range is increased to 12 sq.
 {: .art-body-list}
 
 </div>
@@ -498,6 +586,40 @@ You weave a cloak of invisibility around yourself or an object that you touch, t
 - If you have Expert proficiency in Illusion, the duration increases to 1 minute. Objects that you turn invisible no longer lose their invisbility after an attack if you expend a ⬡ after the attack.
 - With Master proficiency, the duration increases to 1 hour. You can apply 'Vanish' to magical effects that you create and they count as objects.
 - With Legendary proficiency, the target becomes permanently invisible until it either moves or makes/is used to make an attack.
+{: .art-body-list}
+
+</div>
+
+### Ward
+<div class="art-card" markdown="1">
+
+**Ward**{: .art-name} **⬢⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Sigillary (Novice)
+{: .art-tags .art-tags-last}
+
+**Range**{: .art-tag-label} Touch
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} 1 day
+{: .art-tags .art-tags-last}
+
+You imprint your mana in a location or object by touching them. For the duration, if a dweller is within 1 sq of the target, you become aware of their presence. If the target object moves beyond the position where you cast this art, then the effect ends.
+{: .art-body}
+
+**Potency (Enhancement)**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Expert proficiency in Enhancement, the duration increases to 3 days.
+- With Master proficiency, the duration increases to 1 week.
+- With Legendary proficiency, the effect becomes permanent.
+{: .art-body-list}
+
+**Potency (Emission)**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Novice proficiency in Emission, the range to activate this art becomes a point or object you can see within 12 sq.
+- With Expert proficiency, the range that you can sense a presence increases to 3 sq.
+- With Master proficiency, the range that you can sense a presence increases to 6 sq.
+- With Legendary proficiency, the range that you can sense a presence increases to 12 sq.
 {: .art-body-list}
 
 </div>

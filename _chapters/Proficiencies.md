@@ -47,8 +47,8 @@ slug: chapter-4
 ### Manipulation
 ### Divination
 ### Necromancy
-### Fetishism
-### Sealing
+### Hexcraft
+### Sigillary
 
 
 ## Skill Proficiency
