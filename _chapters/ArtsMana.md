@@ -124,6 +124,22 @@ You use mana to enhance your weapon's reach, sending out a flying air blade as y
 
 </div>
 
+### Camouflage
+<div class="art-card" markdown="1">
+
+**Camouflage**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Transmutation (Novice)
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} 1 minute
+{: .art-tags .art-tags-last}
+
+You change the color of your skin and clothes to match your surroundings. For the duration, you gain a bonus to your Stealth checks equal to your Transmutation proficiency modifier.
+{: .art-body}
+
+</div>
+
 ### Charge
 <div class="art-card" markdown="1">
 
@@ -278,10 +294,10 @@ You enhance your legs with mana to propel yourself. You jump 6 sq in any directi
 
 **Lunge**{: .art-name} **⬢⬢**{: .art-action} **1st Tier**{: .art-tier}
 
-**Requirements**{: .art-tag-label} 7 **Strength**{: .attr-str}
+**Requirements**{: .art-tag-label} 7 **Strength**{: .attr-str} · 7 **Agility**{: .attr-agi} · Enhancement (Novice)
 {: .art-tags .art-tags-last}
 
-Make an attack with a weapon that you are wielding. That attack's range increases by 1 sq and deals an additional amount of damage equal to your weapon's average damage. If you make a Called Shot with this attack, it has no penalties to your accuracy.
+You empower your weapon and strike as you move. Take the Step action towards a dweller, then make an attack with a weapon that you are wielding against that dweller. That attack deals an additional amount of damage equal to your weapon's average damage. If you make a Called Shot with this attack, it has no penalties to your accuracy.
 {: .art-body}
 
 </div>
@@ -306,6 +322,20 @@ You must have Auga active to use Oculide. While active, you gain a +5 bonus to A
 
 </div>
 
+### Penetrate
+
+<div class="art-card" markdown="1">
+
+**Penetrate**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} 7 **Dexterity**{: .attr-dex} · Emission (Novice)
+{: .art-tags .art-tags-last}
+
+You empower your attack with the ability to penetrate through your target. The next attack that you make also targets a dweller behind your original target.
+{: .art-body}
+
+</div>
+
 ### Pierce
 
 <div class="art-card" markdown="1">
@@ -315,7 +345,7 @@ You must have Auga active to use Oculide. While active, you gain a +5 bonus to A
 **Requirements**{: .art-tag-label} 7 **Dexterity**{: .attr-dex}
 {: .art-tags .art-tags-last}
 
-If the next attack you make hits, it ignores the **damage reduction** provided by the target's armor.
+You empower your attack with the ability to pierce through defenses. If the next attack you make hits, it ignores the **damage reduction** provided by the target's armor.
 {: .art-body}
 
 **Potency**{: .art-effect-label}
@@ -358,7 +388,7 @@ If the object is a shield or is used as one, it gains additional **DR** against 
 
 **Retrieve**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
 
-**Requirements**{: .art-tag-label} Manipulation (Novice)
+**Requirements**{: .art-tag-label} 7 **Spirit**{: .attr-spi} · Manipulation (Novice)
 {: .art-tags .art-tags-last}
 
 **Range**{: .art-tag-label} 3 sq
@@ -379,7 +409,7 @@ You recall back an object that you've wielded before into your hand. If you have
 ### Second Wind
 <div class="art-card" markdown="1">
 
-**Second Wind**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+**Second Wind**{: .art-name} **⬢⬢**{: .art-action} **1st Tier**{: .art-tier}
 
 **Requirements**{: .art-tag-label} Warrior / Brawler · Enhancement (Novice)
 {: .art-tags .art-tags-last}
@@ -392,12 +422,43 @@ You enhance your natural recovery using mana. You regain 1d10 + your level hit p
 
 </div>
 
+### Shout
+<div class="art-card" markdown="1">
+
+**Shout**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+
+
+**Requirements**{: .art-tag-label} 7 **Constitution**{: .attr-con} · Enhancement (Novice)
+{: .art-tags .art-tags-last}
+
+You shout at an opponent, enhancing your vocal chords with mana. The target must make a Constitution save against your Magic DC, on a failure it takes sonic damage equal to your Magic stat. On a critical failure they become deafened for a number of rounds equal to your Enhancement Proficiency modifier. A dweller has advantage on the saving throw if 
+{: .art-body}
+
+</div>
+
+### Spider
+<div class="art-card" markdown="1">
+
+**Spider**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} 7 **Strength**{: .attr-str} · Transmutation (Novice)
+{: .art-tags .art-tags-last}
+
+**Duration**{: .art-tag-label} 1 minute
+{: .art-tags .art-tags-last}
+
+You change the properties of your skin so that it can stick to surfaces. For the duration, you gain a climbing speed equal to half your base movement speed and can stick to walls and ceilings.
+{: .art-body}
+
+</div>
+
 ### Taunt
 <div class="art-card" markdown="1">
 
 **Taunt**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
 
-**Requirements**{: .art-tag-label} Vesperian (Novice)
+**Requirements**{: .art-tag-label} 7 **Charisma**{: .attr-cha} · Vesperian (Novice)
 {: .art-tags .art-tags-last}
 
 **Range**{: .art-tag-label} 6 sq
@@ -423,7 +484,7 @@ You weave mana into your words which you use to taunt a dweller that can hear an
 
 **Vanish**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
 
-**Requirements**{: .art-tag-label} Illusion (Novice)
+**Requirements**{: .art-tag-label} 7 **Intelligence**{: .attr-int} · Illusion (Novice)
 {: .art-tags .art-tags-last}
 
 **Duration**{: .art-tag-label} **R**{: .notation title="Round"}

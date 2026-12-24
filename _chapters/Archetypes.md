@@ -38,13 +38,13 @@ During your journey in Haros, your archetype and the titles that share a lineage
 
 ### Stats
 
-You gain an additional +1 to **Intelligence**{: .attr-agi}, **Spirit**{: .attr-spi} and **Willpower**{: .attr-wil}.
+You gain an additional +1 to **Intelligence**{: .attr-int}, **Spirit**{: .attr-spi} and **Willpower**{: .attr-wil}.
 
 You gain 4 additional Health Points + your **Constitution**{: .attr-con} modifier. On a level up, you gain an additional 1d4 + your **Constitution**{: .attr-con} modifier Health points. You gain an additional amount of Mana Points equal to your **Spirit**{: .attr-wil} modifier.
 
-Your Maneuver DC is equal to 8 + your **Dexterity**{: .attr-str} modifier + your Proficiency modifier.
+Your Maneuver DC is equal to 8 + your **Dexterity**{: .attr-dex} modifier + your Proficiency modifier.
 
-Your Magic DC is equal to 8 + your **Intelligence**{: .attr-wil} modifier + your Proficiency modifier.
+Your Magic DC is equal to 8 + your **Intelligence**{: .attr-int} modifier + your Proficiency modifier.
 
 ### Proficiencies
 
@@ -54,7 +54,7 @@ You gain Novice Proficiency in Light Blades.
 You gain 4 Novice Skill Proficiencies of your choice that utilize either the Intelligence, Spirit or Willpower attributes. Alternatively, you can forego 2 of those to increase your rank to **Expert** proficiency in any skill of your choice which you already have Novice Proficiency in from another source and that uses one of the aforementioned attributes.
 <br>
 
-You gain Novice Proficiency in **Intelligence**{: .attr-agi}, **Spirit**{: .attr-spi} and **Willpower**{: .attr-wil}.
+You gain Novice Proficiency in **Intelligence**{: .attr-int}, **Spirit**{: .attr-spi} and **Willpower**{: .attr-wil}.
 <br>
 
 You gain Novice Proficiency in your Maneuver and Magic DCs.
