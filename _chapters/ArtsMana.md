@@ -324,7 +324,7 @@ You empower your weapon and strike as you move. Take the Step action towards a d
 
 **Monitor**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
 
-**Requirements**{: .art-tag-label} 7 **Intelligence**{: .attr-str} · Divination (Novice)
+**Requirements**{: .art-tag-label} 7 **Intelligence**{: .attr-int} · Divination (Novice)
 {: .art-tags .art-tags-last}
 
 **Range**{: .art-tag-label} Touch
