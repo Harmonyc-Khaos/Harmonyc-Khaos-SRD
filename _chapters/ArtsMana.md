@@ -195,6 +195,26 @@ You weave mana into sweet words meant to destabilize a dweller that can hear and
 
 </div>
 
+### Magic Projectile
+<div class="art-card" markdown="1">
+
+**Magic Projectile**{: .art-name} **⬡**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Conjuration (Novice)
+{: .art-tags .art-tags-last}
+
+You weave your mana into taking the shape of your weapon's ammunition. The next attack you make with a ranged weapon that you are wielding, you can substitute its ammunition for a conjured version. The weapon instead deals force damage for that attack.
+{: .art-body}
+
+**Potency**{: .art-effect-label}
+{: .art-body .art-body-more}
+- If you have Expert proficiency in Conjuration, you grant the attack a +1 to accuracy and damage.
+- With Master proficiency, you grant the attack a +2 to accuracy and damage.
+- With Legendary proficiency, you grant the attack a +3 to accuracy and damage. If you score a critical strike with that attack, you regain the mana expended to make this attack.
+{: .art-body-list}
+
+</div>
+
 ### Dash
 <div class="art-card" markdown="1">
 
@@ -314,6 +334,23 @@ You enhance your legs with mana to propel yourself. You jump 6 sq in any directi
 {: .art-tags .art-tags-last}
 
 You empower your weapon and strike as you move. Take the Step action towards a dweller, then make an attack with a weapon that you are wielding against that dweller. That attack deals an additional amount of damage equal to your weapon's average damage. If you make a Called Shot with this attack, it has no penalties to your accuracy.
+{: .art-body}
+
+</div>
+
+### Magic Shot
+
+<div class="art-card" markdown="1">
+
+**Magic Shot**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
+
+**Requirements**{: .art-tag-label} Emission (Novice)
+{: .art-tags .art-tags-last}
+
+**Range**{: .art-tag-label} 6 sq
+{: .art-tags .art-tags-last}
+
+You condense your mana in the palm of one of your hands and fire a beam of energy at a target. Make a ranged spell attack, on a hit you deal 1d10 + your Magic modifier force damage. The damage increases by 1d10 per Emission Proficiency rank that you have above Novice.
 {: .art-body}
 
 </div>
