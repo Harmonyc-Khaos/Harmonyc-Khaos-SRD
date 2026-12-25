@@ -519,7 +519,7 @@ If the object is a shield or is used as one, it gains additional **DR** against 
 **Range**{: .art-tag-label} 3 sq
 {: .art-tags .art-tags-last}
 
-You recall back an object that you've wielded before into your hand. If you have a free-hand, you may teleport an object that you've wielded in the past minute back into your hand.
+You recall back an object that you've wielded before into your hand. If you have a free hand, you may teleport an object that you've wielded in the past minute back into your hand.
 {: .art-body}
 
 **Potency**{: .art-effect-label}
@@ -552,12 +552,10 @@ You enhance your natural recovery using mana. You regain 1d10 + your level hit p
 
 **Shout**{: .art-name} **⬢**{: .art-action} **1st Tier**{: .art-tier}
 
-
-
 **Requirements**{: .art-tag-label} 7 **Constitution**{: .attr-con} · Enhancement (Novice)
 {: .art-tags .art-tags-last}
 
-You shout at an opponent, enhancing your vocal chords with mana. The target must make a Constitution save against your Magic DC, on a failure it takes sonic damage equal to your Magic stat. On a critical failure they become deafened for a number of rounds equal to your Enhancement Proficiency modifier. A dweller has advantage on the saving throw if 
+You shout at an opponent, enhancing your vocal chords with mana to create a sound attack. The target must make a Constitution save against your Magic DC, on a failure it takes sonic damage equal to your Magic stat. On a critical failure they become deafened for a number of rounds equal to your Enhancement Proficiency modifier. A dweller has advantage on the saving throw if they are covering their ears.
 {: .art-body}
 
 </div>
